@@ -1,0 +1,171 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LagosChain Market</title><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0f766e">
+<link rel="icon" href="/static/icon.svg"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--bg:#f4f2ec;--card:#fff;--ink:#17201f;--muted:#5d6a68;--line:#e3dfd5;--brand:#0f766e;--brand2:#134e4a;--amber:#b45309;--red:#b91c1c;--green:#15803d;--chip:#eef4f2;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 16px rgba(0,0,0,.04)}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1514;--card:#182120;--ink:#e6ecea;--muted:#9db0ac;--line:#28332f;--brand:#2dd4bf;--brand2:#99f6e4;--amber:#f59e0b;--red:#f87171;--green:#4ade80;--chip:#1f2c2a;--shadow:none}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--brand)}button,input,select,textarea{font:inherit;color:inherit}
+header{position:sticky;top:0;z-index:500;background:var(--card);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;gap:10px}
+header .brand{font-weight:700;letter-spacing:-.01em}header .who{color:var(--muted);font-size:13px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header .clock{font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted)}
+main{max-width:760px;margin:0 auto;padding:14px 16px 96px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:var(--shadow)}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 10px;font-weight:650}
+h3{margin:0 0 6px;font-size:16px}.muted{color:var(--muted)}.small{font-size:13px}.ok{color:var(--green)}.bad{color:var(--red)}.warn{color:var(--amber)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}.kpi{background:var(--chip);border-radius:10px;padding:10px 12px}
+.kpi b{display:block;font-size:20px;font-variant-numeric:tabular-nums}.kpi span{font-size:12px;color:var(--muted)}
+.btn{border:0;border-radius:10px;padding:9px 14px;background:var(--brand);color:#fff;cursor:pointer;font-weight:600}
+@media (prefers-color-scheme:dark){.btn{color:#062a26}}
+.btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--brand)}.btn:disabled{opacity:.5}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.spread{justify-content:space-between}
+input,select,textarea{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 11px}
+.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px 5px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:99px;background:var(--chip);color:var(--brand2);font-weight:600}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.feed div.item{padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.feed .when{font-size:12px;color:var(--muted)}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:600;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;max-width:190px;background:none;border:0;padding:10px 4px 12px;color:var(--muted);font-size:12px;cursor:pointer}
+nav button b{display:block;font-size:19px;line-height:1.1;margin-bottom:2px}nav button.on{color:var(--brand);font-weight:700}
+#map{height:calc(100vh - 230px);min-height:380px;border-radius:12px}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.role{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--card);text-align:left}
+.role:hover{border-color:var(--brand)}.role b{display:block;margin-bottom:2px}.role span{font-size:12px;color:var(--muted)}
+.product{display:grid;grid-template-columns:1fr auto;gap:6px 10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.product:last-child{border-bottom:0}.price{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
+.qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden}.qty button{border:0;background:var(--chip);width:32px;height:34px;cursor:pointer;font-size:16px}
+.qty span{width:30px;text-align:center;font-variant-numeric:tabular-nums}
+.chat{display:flex;flex-direction:column;gap:8px;min-height:240px}.msg{max-width:88%;padding:9px 12px;border-radius:14px;white-space:pre-wrap}
+.msg.me{align-self:flex-end;background:var(--brand);color:#fff;border-bottom-right-radius:4px}@media (prefers-color-scheme:dark){.msg.me{color:#062a26}}
+.msg.bot{align-self:flex-start;background:var(--chip);border-bottom-left-radius:4px}.msg .meta{display:block;font-size:11px;opacity:.75;margin-top:4px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.chips button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 11px;font-size:13px;cursor:pointer}
+.askbar{display:flex;gap:8px;margin-top:10px}.askbar input{flex:1;min-width:0}
+.toggle{display:inline-flex;align-items:center;gap:8px;cursor:pointer;user-select:none}.toggle i{width:42px;height:24px;border-radius:99px;background:var(--line);position:relative;transition:.2s;flex:none}
+.toggle i:after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s}.toggle.on i{background:var(--green)}.toggle.on i:after{left:21px}
+.big{font-size:26px!important;font-weight:750;letter-spacing:-.02em}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--muted);margin-top:8px}
+.hide{display:none!important}.err{color:var(--red);font-size:13px}
+.leaflet-container{font:inherit}.vmark{border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.35)}.hmark{border-radius:4px;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.4);color:#fff;font:700 11px/1 system-ui;letter-spacing:-.02em;display:flex;align-items:center;justify-content:center}
+.umark{transform:rotate(45deg);border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.4);background:#111}
+</style></head><body>
+<header><span class="brand">LagosChain Market</span><span class="who" id="who">Sign in to your agent</span><span class="clock" id="clock"></span>
+<button class="btn ghost hide" id="out" onclick="logout()" style="padding:5px 10px">Sign out</button></header>
+<main>
+<section id="login">
+ <div class="card"><h3>Every role has its own agent</h3><p class="muted small" style="margin:0 0 12px">Pick a demo account (prototype only; the password is the username). Your agent acts for you through the Orchestrator; you can watch it, override it, and ask it questions in English or Pidgin.</p>
+ <div class="roles" id="roles"></div></div>
+ <div class="card"><h2>Or sign in</h2><div class="row"><input id="u" placeholder="username" autocomplete="username"><input id="p" type="password" placeholder="password" autocomplete="current-password"><button class="btn" onclick="login($('u').value,$('p').value)">Sign in</button></div><div id="lerr" class="err"></div></div>
+</section>
+<section id="v-home" class="hide"></section>
+<section id="v-map" class="hide"><div class="card" style="padding:8px"><div id="map"></div><div class="legend" id="legend"></div></div></section>
+<section id="v-ask" class="hide"><div class="card"><h2 id="askTitle">Ask your agent</h2><div class="chat" id="chat"></div><div class="chips" id="chips"></div>
+ <div class="askbar"><input id="q" placeholder="Ask in English or Pidgin…" onkeydown="if(event.key==='Enter')ask()"><button class="btn" id="askBtn" onclick="ask()">Ask</button></div></div></section>
+<section id="v-act" class="hide"><div class="card"><h2>What my agent did, and why</h2><div class="feed" id="feed"></div></div></section>
+</main>
+<nav id="nav" class="hide"><button data-v="home" class="on"><b>⌂</b>Home</button><button data-v="map"><b>◎</b>Map</button><button data-v="ask"><b>✎</b>Ask agent</button><button data-v="act"><b>≡</b>Activity</button></nav>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const $=id=>document.getElementById(id);let S={token:null,me:null,view:'home',zone:null,qty:{},hist:[],open:{}};
+try{S.token=localStorage.getItem('lcm_token')}catch(e){}
+const N=x=>x==null?'–':'₦'+Math.round(x).toLocaleString('en-NG');const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function api(path,opt={}){opt.headers=Object.assign({'Content-Type':'application/json'},S.token?{Authorization:'Bearer '+S.token}:{});const r=await fetch(path,opt);if(r.status===401&&S.me){logout();throw new Error('signed out')}if(!r.ok)throw new Error(await r.text());return r.json()}
+const ROLE_INFO={consumer:['Consumer','Shop from every supplier; your agent finds the best price'],supplier:['Supplier company','Your hubs, prices, stock and restocking'],importer:['Importer / manufacturer','Bulk orders from supplier companies'],fleet_owner:['Fleet owner','Your vehicles, drivers and earnings'],driver:['Driver','Your trips, location and money'],admin:['Platform operator','Everything, plus the operations dashboard'],developer:['Developer','Everything'],retailer:['Shop','Your shop']};
+function showRoles(){const pick={consumer:['consumer1','consumer2'],supplier:['eko','lagoon','mainland'],importer:['atlantic','tincan','agbara','mile12'],fleet_owner:['swiftride','kobo'],driver:['tunde','chinedu','musa'],admin:['admin']};
+$('roles').innerHTML=Object.entries(pick).map(([r,us])=>`<div class="role"><b>${ROLE_INFO[r][0]}</b><span>${ROLE_INFO[r][1]}</span><div class="row" style="margin-top:8px">${us.map(u=>`<button class="btn ghost" style="padding:4px 9px;font-size:13px" onclick="login('${u}','${u}')">${u}</button>`).join('')}</div></div>`).join('')}
+async function login(u,p){$('lerr').textContent='';try{const d=await api('/api/v1/auth/token',{method:'POST',body:JSON.stringify({username:u,password:p})});S.token=d.access_token;try{localStorage.setItem('lcm_token',S.token)}catch(e){}S.hist=[];S.zone=null;$('chat').innerHTML='';await boot()}catch(e){$('lerr').textContent='Sign-in failed: '+e.message}}
+function logout(){FIT=false;S.token=null;S.me=null;try{localStorage.removeItem('lcm_token')}catch(e){}$('login').classList.remove('hide');['v-home','v-map','v-ask','v-act'].forEach(v=>$(v).classList.add('hide'));$('nav').classList.add('hide');$('out').classList.add('hide');$('who').textContent='Sign in to your agent';$('chat').innerHTML='';$('clock').textContent=''}
+async function boot(){S.me=await api('/api/v2/me');S.zone=S.zone||S.me.entity;$('login').classList.add('hide');$('nav').classList.remove('hide');$('out').classList.remove('hide');
+$('who').textContent=(ROLE_INFO[S.me.role]||[S.me.role])[0]+' · '+S.me.label;$('askTitle').textContent='Ask your agent · '+(S.me.llm?'frontier model (Claude)':'rules (no model key set)');chips();go('home')}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.v));
+function go(v){S.view=v;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));['home','map','ask','act'].forEach(x=>$('v-'+x).classList.toggle('hide',x!==v));if(v==='map'){initMap();setTimeout(()=>MAP&&MAP.invalidateSize(),50)}refresh()}
+async function refresh(){if(!S.me)return;try{if(S.view==='home')await home();if(S.view==='map')await drawMap();if(S.view==='act')await feed()}catch(e){console.warn(e)}}
+function clock(c){$('clock').textContent=`Day ${c.day} · ${c.time}`}
+function decisionsHtml(ds){return ds&&ds.length?ds.map(d=>`<div class="item"><span class="tag">${esc(d.agent)}</span> ${esc(d.explanation)}<div class="when">${esc(d.when||'')}</div></div>`).join(''):'<p class="muted small">No decisions yet. They appear here as your agent acts.</p>'}
+async function feed(){const ds=await api('/api/v2/decisions?limit=25');$('feed').innerHTML=decisionsHtml(ds)}
+// ---------------------------------------------------------------- home views
+async function home(){const r=S.me.role,el=$('v-home');const keep=window.scrollY;
+if(r==='consumer'){const d=await api('/api/v2/consumer/home?zone='+encodeURIComponent(S.zone||''));clock(d.clock);el.innerHTML=consumerHtml(d)}
+else if(r==='supplier'){const d=await api('/api/v2/supplier/home');clock(d.clock);el.innerHTML=supplierHtml(d)}
+else if(r==='importer'){const d=await api('/api/v2/importer/home');clock(d.clock);el.innerHTML=importerHtml(d)}
+else if(r==='fleet_owner'){const d=await api('/api/v2/fleet/home');clock(d.clock);el.innerHTML=fleetHtml(d)}
+else if(r==='driver'){const d=await api('/api/v2/driver/home');clock(d.clock);el.innerHTML=driverHtml(d)}
+else{const d=await api('/api/v1/dashboard/state');clock(d.clock);const k=d.kpis;el.innerHTML=`<div class="card"><h2>Platform</h2><div class="kpis">${[['On time',k.on_time_rate==null?'–':(k.on_time_rate*100).toFixed(1)+'%'],['Orders',k.orders_total],['Consumer spending',N(k.consumer_spend_ngn)],['Drivers kept',N(k.driver_earnings_ngn)],['Vehicles busy',k.vehicles_busy+'/'+k.vehicles_total],['Vehicle-km',Math.round(k.vehicle_km)]].map(([a,b])=>`<div class="kpi"><b>${b}</b><span>${a}</span></div>`).join('')}</div><p class="small"><a href="/dashboard">Open the operations dashboard →</a></p></div><div class="card"><h2>Latest decisions</h2><div class="feed">${decisionsHtml(d.decisions)}</div></div>`}
+Object.keys(S.open).forEach(sku=>{if(S.open[sku])showCompare(sku)});window.scrollTo(0,keep)}
+let ZONES=null;
+function consumerHtml(d){const zsel=ZONES?`<select aria-label="delivery area" onchange="S.zone=this.value;refresh()">${Object.entries(ZONES).map(([k,v])=>`<option value="${k}" ${k===d.zone?'selected':''}>${esc(v)}</option>`).join('')}</select>`:esc(d.zone_name);
+const prods=d.products.map(p=>{const b=p.best,q=S.qty[p.sku]||1;return `<div class="product"><div><b>${esc(p.name)}</b><div class="small muted">${b?`Best now: ${esc(b.company_name)} – ${esc(b.hub_name)} · about ${b.eta} min`:'No hub has stock online'}</div>
+${p.range?`<div class="small muted">${p.offers} offers, ${N(p.range[0])}–${N(p.range[1])} a unit</div>`:''}</div>
+<div style="text-align:right"><div class="price">${b?N(b.unit_price):'–'}</div><div class="small muted">${b?'+ '+N(b.delivery)+' delivery':''}</div></div>
+<div class="row"><div class="qty"><button aria-label="fewer" onclick="setQ('${p.sku}',-1)">−</button><span>${q}</span><button aria-label="more" onclick="setQ('${p.sku}',1)">+</button></div><button class="btn ghost" style="padding:6px 10px" onclick="compare('${p.sku}')">${S.open[p.sku]?'Hide':'Compare'}</button></div>
+<div style="text-align:right"><button class="btn" ${b?'':'disabled'} onclick="buy('${p.sku}')">Buy ${q}</button></div><div id="cmp-${p.sku}" class="tablewrap" style="grid-column:1/-1"></div></div>`}).join('');
+const orders=d.orders.length?d.orders.map(o=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)"><div class="row spread"><b>${o.order_id} · ${o.qty} × ${esc(o.product)}</b><span class="tag">${o.status}</span></div>
+<div class="small">${esc(o.company_name||'')} – ${esc(o.hub_name||'')} · ${N(o.goods_ngn)} + ${N(o.delivery_paid_ngn||o.delivery_quote_ngn)} delivery · due ${esc(o.due)}${o.delivered?' · delivered '+esc(o.delivered):''}${o.driver?' · driver '+esc(o.driver):''}</div>
+${o.agent_reason?`<div class="small muted">Why: ${esc(o.agent_reason)}</div>`:''}</div>`).join(''):'<p class="muted small">No orders yet. Buy above, ask your agent, or dial the USSD menu.</p>';
+return `<div class="card"><div class="row spread"><h2 style="margin:0">Deliver to</h2>${zsel}</div><div id="buyMsg" class="small" style="margin-top:6px">${S.buyMsg||''}</div></div>
+<div class="card"><h2>Products · the best offer your agent can find</h2>${prods}</div><div class="card"><h2>My orders</h2>${orders}</div>`}
+function setQ(s,dx){S.qty[s]=Math.max(1,Math.min(20,(S.qty[s]||1)+dx));refresh()}
+function compare(sku){S.open[sku]=!S.open[sku];refresh()}
+async function showCompare(sku){const box=$('cmp-'+sku);if(!box)return;const rows=await api(`/api/v2/consumer/offers?sku=${sku}&zone=${S.zone}&qty=${S.qty[sku]||1}`);
+box.innerHTML=`<table><tr><th>Supplier – hub</th><th class="num">Goods</th><th class="num">Delivery</th><th class="num">Total</th><th class="num">Min</th></tr>${rows.map((o,i)=>`<tr${i===0?' style="font-weight:700"':''}><td>${esc(o.company_name)} – ${esc(o.hub_name)}${o.feasible?'':' <span class="warn small">(too slow)</span>'}</td><td class="num">${N(o.goods)}</td><td class="num">${N(o.delivery)}</td><td class="num">${N(o.total)}</td><td class="num">${o.eta}</td></tr>`).join('')}</table>`}
+async function buy(sku){const q=S.qty[sku]||1;S.buyMsg='Your agent is comparing offers…';$('buyMsg').textContent=S.buyMsg;try{const o=await api('/api/v2/consumer/orders',{method:'POST',body:JSON.stringify({sku,qty:q,zone:S.zone})});
+S.buyMsg=`<span class="ok">Order ${o.order_id} placed</span>: ${esc(o.company_name)} – ${esc(o.hub_name)}, ${N(o.goods_ngn+o.delivery_quote_ngn)} with delivery, due ${esc(o.due)}.`;refresh()}catch(e){S.buyMsg='<span class="bad">'+esc(e.message)+'</span>';$('buyMsg').innerHTML=S.buyMsg}}
+function arrow(m){return m>1.005?' <span class="bad" title="premium: stock short">▲</span>':m<0.995?' <span class="ok" title="discount: stock high">▼</span>':''}
+function supplierHtml(d){const t=d.today,T=d.total;
+const hubs=d.hubs.map(h=>`<div class="card"><div class="row spread"><h3><span class="dot" style="background:${d.colour}"></span>${esc(h.name)}</h3><span class="${h.online?'ok':'bad'} small">${h.online?'online':'offline'} · ${h.pending} jobs waiting</span></div>
+<div class="tablewrap"><table><tr><th>Product</th><th class="num">Stock</th><th class="num">On order</th><th class="num">Cover (days)</th><th class="num">List</th><th class="num">Agent's price</th></tr>${h.products.map(p=>`<tr><td>${esc(p.name)}</td><td class="num">${p.stock}</td><td class="num">${p.on_order||''}</td><td class="num ${p.cover_days<1.5?'bad':''}">${p.cover_days}</td><td class="num">${N(p.list_price)}</td><td class="num"><b>${N(p.price)}</b>${arrow(p.multiplier)}</td></tr>`).join('')}</table></div></div>`).join('');
+const buys=d.recent_purchases.length?`<div class="tablewrap"><table><tr><th>Bought from</th><th>Product</th><th class="num">Qty</th><th class="num">Cost</th><th class="num">Lead (days)</th></tr>${d.recent_purchases.map(p=>`<tr><td>${esc(p.seller)}</td><td>${esc(p.sku)}</td><td class="num">${p.qty}</td><td class="num">${N(p.ngn)}</td><td class="num">${p.lead_days}</td></tr>`).join('')}</table></div>`:'<p class="muted small">No restocking purchases yet.</p>';
+return `<div class="card"><h2>${esc(d.company_name)}</h2><div class="kpis"><div class="kpi"><b>${t.orders}</b><span>consumer orders today</span></div><div class="kpi"><b>${N(t.goods_ngn)}</b><span>consumer sales today</span></div><div class="kpi"><b>${N(T.goods_ngn)}</b><span>consumer sales (all)</span></div><div class="kpi"><b>${N(T.purchases_ngn)}</b><span>restocking bought</span></div></div>
+<p class="small muted" style="margin:8px 0 0">Your Supplier Agent prices each hub's stock from its cover (▼ discount when stock is above plan, ▲ premium when short) and restocks from the cheapest importer that can arrive in time.</p></div>${hubs}<div class="card"><h2>Recent restocking (Supplier Agent)</h2>${buys}</div>`}
+function importerHtml(d){const t=d.today,T=d.total;const prods=Object.entries(d.products).map(([s,p])=>`<tr><td>${esc(p.name)}</td><td class="num">${N(p.unit_price)}</td><td class="num">${p.network_daily_demand}</td><td class="num">${p.hub_stock}</td><td class="num">${p.on_order_all_sellers}</td></tr>`).join('');
+const rec=d.recent.length?`<div class="tablewrap"><table><tr><th>Day</th><th>Company</th><th>Product</th><th class="num">Qty</th><th class="num">Value</th></tr>${d.recent.map(r=>`<tr><td class="small">${Math.floor(r.t/1440)}</td><td>${esc(r.company)}</td><td>${esc(r.sku)}</td><td class="num">${r.qty}</td><td class="num">${N(r.ngn)}</td></tr>`).join('')}</table></div>`:'<p class="muted small">No orders yet.</p>';
+return `<div class="card"><h2>${esc(d.name)} · ${esc(d.kind)} · ${esc(d.site)}</h2><div class="kpis"><div class="kpi"><b>${t.orders}</b><span>orders today</span></div><div class="kpi"><b>${N(t.ngn)}</b><span>sales today</span></div><div class="kpi"><b>${T.orders}</b><span>orders (all)</span></div><div class="kpi"><b>${N(T.ngn)}</b><span>sales (all)</span></div></div>
+<p class="small muted" style="margin:8px 0 0">Lead time you quote: ${d.lead_time_days.mean} days on average (± ${d.lead_time_days.sd}). Supplier Agents buy from you when you are the cheapest offer that can arrive before their stock runs out.</p></div>
+<div class="card"><h2>Your products and the network's demand</h2><div class="tablewrap"><table><tr><th>Product</th><th class="num">Your price</th><th class="num">Demand a day</th><th class="num">Hub stock</th><th class="num">On order</th></tr>${prods}</table></div></div>
+<div class="card"><h2>Sales by company</h2>${Object.entries(d.by_company).map(([c,v])=>`<div class="row spread small" style="padding:4px 0"><span>${esc(c)}</span><b>${N(v)}</b></div>`).join('')||'<p class="muted small">None yet.</p>'}</div><div class="card"><h2>Recent orders</h2>${rec}</div>`}
+function fleetHtml(d){const t=d.today,T=d.total;const rows=d.vehicles.map(v=>`<tr><td><b>${esc(v.driver)}</b><div class="small muted">${esc(v.type.replace('_',' '))} · ${esc(v.hub_name)}</div></td><td class="small">${esc(v.state)}</td><td class="num">${v.today.trips}</td><td class="num">${N(v.today.owner_ngn)}</td><td class="num">${N(v.total.owner_ngn)}</td>
+<td><span class="toggle ${v.online?'on':''}" role="switch" aria-checked="${v.online}" onclick="fleetToggle('${v.id}',${!v.online})"><i></i></span></td></tr>`).join('');
+return `<div class="card"><h2>${esc(d.name)}</h2><div class="kpis"><div class="kpi"><b>${d.vehicles.length}</b><span>vehicles</span></div><div class="kpi"><b>${d.busy}</b><span>on trips now</span></div><div class="kpi"><b>${N(t.fees_ngn)}</b><span>fees today</span></div><div class="kpi"><b>${N(t.owner_ngn)}</b><span>company share today</span></div><div class="kpi"><b>${N(T.owner_ngn)}</b><span>company share (all)</span></div></div>
+<p class="small muted" style="margin:8px 0 0">Each driver's agent bids for routes at its own rate; the Orchestrator awards each route to the lowest bid. Switch a vehicle off duty and it stops bidding.</p></div>
+<div class="card"><h2>Vehicles</h2><div class="tablewrap"><table><tr><th>Driver</th><th>Now</th><th class="num">Trips today</th><th class="num">Share today</th><th class="num">Share (all)</th><th>On duty</th></tr>${rows}</table></div></div>`}
+async function fleetToggle(id,on){await api('/api/v2/fleet/availability',{method:'POST',body:JSON.stringify({vehicle:id,online:on})});refresh()}
+function driverHtml(d){const v=d.vehicle,c=d.current;const hm=t=>`${String(Math.floor(t%1440/60)).padStart(2,'0')}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+const trips=d.recent_trips.length?`<div class="tablewrap"><table><tr><th>When</th><th class="num">km</th><th class="num">Fees</th><th class="num">You kept</th></tr>${d.recent_trips.map(r=>`<tr><td class="small">day ${Math.floor(r.t/1440)} ${hm(r.t)}</td><td class="num">${r.km}</td><td class="num">${N(r.fees)}</td><td class="num">${N(r.driver)}</td></tr>`).join('')}</table></div>`:'<p class="muted small">No trips yet.</p>';
+return `<div class="card"><div class="row spread"><div><h3>${esc(v.driver)}</h3><div class="small muted">${esc(v.type.replace('_',' '))} · ${esc(v.hub_name)} · ${esc(v.owner_name)}</div></div>
+<span class="toggle ${v.online?'on':''}" role="switch" aria-checked="${v.online}" onclick="driverToggle(${!v.online})"><i></i><b class="small">${v.online?'Online':'Offline'}</b></span></div>
+<p style="margin:10px 0 0"><span class="tag">${esc(v.state)}</span>${c&&c.leg?` <span class="small">${esc(c.leg.from)} → ${esc(c.leg.to)}, arriving ${esc(c.leg.arrive)}</span>`:''}</p></div>
+<div class="card"><h2>My money</h2><div class="kpis"><div class="kpi"><b class="big">${N(v.today.driver_ngn)}</b><span>kept today (after fuel)</span></div><div class="kpi"><b class="big">${N(v.total.driver_ngn)}</b><span>kept so far</span></div><div class="kpi"><b>${N(v.today.fees_ngn)}</b><span>fees earned today</span></div><div class="kpi"><b>${v.today.trips}</b><span>trips today</span></div></div>
+<p class="small muted" style="margin:8px 0 0">${esc(d.share_rule)} Your Driver Agent bids for routes at ${Math.round(v.rate*100)}% of the posted tariff.</p></div><div class="card"><h2>Recent trips</h2>${trips}</div>`}
+async function driverToggle(on){await api('/api/v2/driver/availability',{method:'POST',body:JSON.stringify({online:on})});refresh()}
+// ---------------------------------------------------------------------- map
+let MAP=null,LAYER=null,FIT=false;
+function initMap(){if(MAP||!window.L)return;MAP=L.map('map').setView([6.53,3.37],11);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}).addTo(MAP);LAYER=L.layerGroup().addTo(MAP)}
+function icon(html,size){return L.divIcon({html,className:'',iconSize:[size,size],iconAnchor:[size/2,size/2]})}
+async function drawMap(){if(!MAP){initMap();if(!MAP){$('legend').textContent='The map library could not load (no internet?).';return}}const d=await api('/api/v2/map');clock(d.clock);const me=S.me;LAYER.clearLayers();const pts=[];
+d.markets.forEach(m=>{pts.push([m.lat,m.lon]);L.circleMarker([m.lat,m.lon],{radius:5,color:'#475569',weight:1,fillColor:m.online?'#94a3b8':'#ef4444',fillOpacity:.9}).bindTooltip(esc(m.name)).addTo(LAYER)});
+d.upstream.forEach(u=>{pts.push([u.lat,u.lon]);L.marker([u.lat,u.lon],{icon:icon(`<div class="umark" style="width:13px;height:13px"></div>`,13)}).bindTooltip(`<b>${esc(u.name)}</b><br>${esc(u.kind)} · ${esc(u.site)}`).addTo(LAYER)});
+d.hubs.forEach(h=>{const mine=me.role==='supplier'&&h.company===me.entity;const sz=mine?28:25;L.marker([h.lat,h.lon],{icon:icon(`<div class="hmark" style="width:${sz}px;height:${sz}px;background:${h.online?h.colour:'#ef4444'};${mine?'outline:3px solid #facc15':''}">${h.id}</div>`,sz),zIndexOffset:500}).bindTooltip(`<b>${esc(h.company_name)}</b><br>${esc(h.name)} · ${h.online?'online':'OFFLINE'} · ${h.pending} jobs`).addTo(LAYER)});
+const IDLE={};d.vehicles.forEach(v=>{if(!v.busy){const k=v.lat.toFixed(4)+','+v.lon.toFixed(4);(IDLE[k]=IDLE[k]||[]).push(v.id)}});const ringAt=(v,sz)=>{if(v.busy)return[sz/2,sz/2];const a=IDLE[v.lat.toFixed(4)+','+v.lon.toFixed(4)],ang=2*Math.PI*a.indexOf(v.id)/a.length-Math.PI/2,r=20;return[sz/2-r*Math.cos(ang),sz/2-r*Math.sin(ang)]};
+d.vehicles.forEach(v=>{const mine=(me.role==='driver'&&v.driver===me.entity)||(me.role==='fleet_owner'&&v.owner===me.entity);if(me.role==='fleet_owner'&&!mine)return;
+const sz=mine&&me.role==='driver'?18:v.busy?11:8;L.marker([v.lat,v.lon],{icon:L.divIcon({html:`<div class="vmark" style="width:${sz}px;height:${sz}px;background:${v.online?v.colour:'#9ca3af'};${v.busy||mine?'':'opacity:.55'}"></div>`,className:'',iconSize:[sz,sz],iconAnchor:ringAt(v,sz)}),zIndexOffset:mine?1000:800}).bindTooltip(`<b>${esc(v.driver)}</b> (${esc(v.type.replace('_',' '))}, ${esc(v.owner_name)})<br>${esc(v.state)}`).addTo(LAYER)});
+if(!FIT&&pts.length){const own=d.vehicles.find(v=>me.role==='driver'&&v.driver===me.entity);if(own){MAP.setView([own.lat,own.lon],12)}else{MAP.fitBounds(d.hubs.map(h=>[h.lat,h.lon]).concat(d.markets.map(m=>[m.lat,m.lon])),{padding:[20,20]})}FIT=true}
+$('legend').innerHTML=Object.values(d.companies).map(c=>`<span><span class="dot" style="background:${c.colour}"></span>${esc(c.name)} hub</span>`).join('')+`<span><span class="dot" style="background:#111;transform:rotate(45deg)"></span>Importer / manufacturer</span><span><span class="dot" style="background:#94a3b8;border-radius:50%"></span>Market zone</span>`+Object.values(d.owners).map(o=>`<span><span class="dot" style="background:${o.colour};border-radius:50%"></span>${esc(o.name)} vehicle</span>`).join('')+'<span>Faded = idle at hub · red = offline</span>'}
+// ---------------------------------------------------------------------- ask
+const CHIPS={consumer:['Which supplier get rice pass cheap for my area?','Abeg bring two bag rice come Yaba','Where my last order dey?','Why you choose that supplier?'],
+supplier:['Which of my hubs go run out first?','Why did you change the price of rice?','How much did we sell today?','Which importer did we buy from, and why?'],
+importer:['How many orders did I get today?','Which company buys the most from me?','What is the demand for rice across Lagos?'],
+fleet_owner:['Which of my vehicles are idle?','How much did my fleet make today?','Who is my best earner?'],
+driver:['How much I don make today?','Where I dey go now?','Why I win that route?','Make I go offline'],
+admin:['How is the platform doing?','Which hubs are offline?'],developer:['How is the platform doing?']};
+function chips(){$('chips').innerHTML=(CHIPS[S.me.role]||[]).map(c=>`<button onclick="$('q').value=this.textContent;ask()">${esc(c)}</button>`).join('')}
+function bubble(text,who,meta){const d=document.createElement('div');d.className='msg '+who;d.innerHTML=esc(text)+(meta?`<span class="meta">${esc(meta)}</span>`:'');$('chat').appendChild(d);d.scrollIntoView({block:'end',behavior:'smooth'});return d}
+async function ask(){const q=$('q').value.trim();if(!q)return;$('q').value='';bubble(q,'me');const w=bubble('Your agent is checking…','bot');$('askBtn').disabled=true;
+try{const r=await api('/api/v2/ask',{method:'POST',body:JSON.stringify({question:q,history:S.hist})});w.remove();
+const tools=(r.tools||[]).map(t=>t.tool||t).join(', ');bubble(r.answer||'(no answer)','bot',`${r.path}${tools?' · used '+tools:''} · ${r.seconds}s`);S.hist.push({role:'user',content:q},{role:'assistant',content:r.answer||''});S.hist=S.hist.slice(-8)}
+catch(e){w.textContent='Error: '+e.message}finally{$('askBtn').disabled=false}}
+// ---------------------------------------------------------------------- start
+fetch('/api/v1/catalogue').then(r=>r.json()).then(c=>{ZONES=c.zones}).catch(()=>{});
+showRoles();if(S.token)boot().catch(()=>logout());setInterval(()=>{if(S.view!=='ask')refresh()},3000);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
+</script></body></html>

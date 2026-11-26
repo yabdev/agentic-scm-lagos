@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Agentic supply chain for smart cities: a Lagos marketplace proof of concept (code, configuration and per-run results)"
+version: "2.1"
+date-released: "2026-11-04"
+license: MIT
+authors:
+  - family-names: Ibeh
+    given-names: Jude Kelechi
+    affiliation: "University of Lagos"
+repository-code: "https://github.com/yabdev/agentic-scm-lagos"
+keywords:
+  - agentic AI
+  - digital twin
+  - supply chain
+  - smart city
+  - multi-agent systems
+  - Lagos

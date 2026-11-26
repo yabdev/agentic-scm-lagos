@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LagosChain Operations</title><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>#map{height:440px;border-radius:8px}.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--muted);margin-top:8px}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.vmark{border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.35)}.hmark{border-radius:4px;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.4);color:#fff;font:700 11px/1 system-ui;letter-spacing:-.02em;display:flex;align-items:center;justify-content:center}.umark{transform:rotate(45deg);border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.4);background:#111}</style></head><body>
+<header><h1>LagosChain — agentic marketplace operations</h1>
+<div class="row"><span id="clock" class="muted">not connected</span>
+<input id="u" value="admin" size="8" aria-label="username"><input id="p" value="admin" type="password" size="8" aria-label="password">
+<button id="signin" onclick="login()">Sign in</button><span id="who" class="muted"></span></div></header>
+<main>
+<section class="card" style="grid-column:1/-1"><h2>Key indicators</h2><div class="kpis" id="kpis"></div>
+<div class="row" style="margin-top:12px"><button onclick="adv(30)">+30 min</button><button onclick="adv(120)">+2 h</button><button onclick="adv(480)">+8 h</button>
+<select id="node" aria-label="node"></select><button class="alt" onclick="outage()">Take offline 60 min</button><a href="/app">Mobile app (all roles)</a> · <a href="/ussd">USSD simulator</a> · <a href="/docs">API docs</a></div></section>
+<section class="card wide"><h2>Live map — supplier hubs, importers, markets and vehicles</h2><div id="map"></div><div class="legend" id="legend"></div></section>
+<section class="card"><h2>Agent decisions (latest)</h2><div class="feed" id="feed"></div></section>
+<section class="card" style="grid-column:1/-1"><h2>Supplier companies' hubs</h2><div id="hubs"></div></section>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+let T=null,MAP=null,LAYER=null;const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const N=x=>x==null?'–':'₦'+Math.round(x).toLocaleString('en-NG');
+async function api(path,opt={}){opt.headers=Object.assign({'Content-Type':'application/json'},opt.headers||{},T?{Authorization:'Bearer '+T}:{});const r=await fetch(path,opt);if(!r.ok)throw new Error(await r.text());return r.json()}
+async function login(){const d=await api('/api/v1/auth/token',{method:'POST',body:JSON.stringify({username:$('u').value,password:$('p').value})});T=d.access_token;['u','p','signin'].forEach(i=>$(i).style.display='none');$('who').textContent='Signed in as '+$('u').value;refresh()}
+async function adv(m){await api('/api/v1/admin/advance?minutes='+m,{method:'POST'});refresh()}
+async function outage(){await api('/api/v1/admin/node',{method:'POST',body:JSON.stringify({node:$('node').value,online:false,minutes:60})});refresh()}
+function pct(x){return x==null?'–':(100*x).toFixed(1)+'%'}
+function icon(html,size){return L.divIcon({html,className:'',iconSize:[size,size],iconAnchor:[size/2,size/2]})}
+async function drawMap(){if(!window.L)return;if(!MAP){MAP=L.map('map').setView([6.53,3.37],11);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}).addTo(MAP);LAYER=L.layerGroup().addTo(MAP)}
+const d=await api('/api/v2/map');LAYER.clearLayers();
+d.markets.forEach(m=>L.circleMarker([m.lat,m.lon],{radius:5,color:'#475569',weight:1,fillColor:m.online?'#94a3b8':'#ef4444',fillOpacity:.9}).bindTooltip(esc(m.name)).addTo(LAYER));
+d.upstream.forEach(u=>L.marker([u.lat,u.lon],{icon:icon('<div class="umark" style="width:13px;height:13px"></div>',13)}).bindTooltip(`<b>${esc(u.name)}</b><br>${esc(u.kind)} · ${esc(u.site)}`).addTo(LAYER));
+d.hubs.forEach(h=>L.marker([h.lat,h.lon],{icon:icon(`<div class="hmark" style="width:26px;height:26px;background:${h.online?h.colour:'#ef4444'}">${h.id}</div>`,26),zIndexOffset:500}).bindTooltip(`<b>${esc(h.company_name)}</b><br>${esc(h.name)} · ${h.online?'online':'OFFLINE'} · ${h.pending} jobs`).addTo(LAYER));
+const IDLE={};d.vehicles.forEach(v=>{if(!v.busy){const k=v.lat.toFixed(4)+','+v.lon.toFixed(4);(IDLE[k]=IDLE[k]||[]).push(v.id)}});const ringAt=(v,sz)=>{if(v.busy)return[sz/2,sz/2];const a=IDLE[v.lat.toFixed(4)+','+v.lon.toFixed(4)],ang=2*Math.PI*a.indexOf(v.id)/a.length-Math.PI/2,r=20;return[sz/2-r*Math.cos(ang),sz/2-r*Math.sin(ang)]};
+d.vehicles.forEach(v=>{const sz=v.busy?11:8;L.marker([v.lat,v.lon],{icon:L.divIcon({html:`<div class="vmark" style="width:${sz}px;height:${sz}px;background:${v.online?v.colour:'#9ca3af'};${v.busy?'':'opacity:.55'}"></div>`,className:'',iconSize:[sz,sz],iconAnchor:ringAt(v,sz)}),zIndexOffset:800}).bindTooltip(`<b>${esc(v.driver)}</b> (${esc(v.type.replace('_',' '))}, ${esc(v.owner_name)})<br>${esc(v.state)}`).addTo(LAYER)});
+$('legend').innerHTML=Object.values(d.companies).map(c=>`<span><span class="dot" style="background:${c.colour}"></span>${esc(c.name)} hub</span>`).join('')+'<span><span class="dot" style="background:#111;transform:rotate(45deg)"></span>Importer / manufacturer</span><span><span class="dot" style="background:#94a3b8;border-radius:50%"></span>Market zone</span>'+Object.values(d.owners).map(o=>`<span><span class="dot" style="background:${o.colour};border-radius:50%"></span>${esc(o.name)} vehicle</span>`).join('')+'<span>Faded = idle · red = offline</span>'}
+async function refresh(){if(!T)return;let s;try{s=await api('/api/v1/dashboard/state')}catch(e){$('clock').textContent='error: '+e.message;return}
+$('clock').textContent=`Day ${s.clock.day}, ${s.clock.time} · scenario: ${s.scenario} · language: ${s.llm.on?'frontier model':'rules'}`;const k=s.kpis;
+$('kpis').innerHTML=[['Walk-in fill rate',pct(k.fill_rate)],['On-time deliveries',pct(k.on_time_rate)],['Orders',k.orders_total],['Delivered',k.orders_delivered],['Consumer spending',N(k.consumer_spend_ngn)],['Drivers kept',N(k.driver_earnings_ngn)],['Vehicle-km',k.vehicle_km.toFixed(0)],['Vehicles busy',k.vehicles_busy+'/'+k.vehicles_total],['Reallocations',k.reallocations]].map(([a,b])=>`<div class="kpi"><b>${b}</b><span>${a}</span></div>`).join('');
+const sel=$('node');if(!sel.options.length){Object.entries(s.nodes).forEach(([id,n])=>{const o=document.createElement('option');o.value=id;o.textContent=id+' '+n.name+(s.hubs[id]?' ('+s.hubs[id].company_name+')':'');sel.appendChild(o)})}
+$('hubs').innerHTML='<table><tr><th>Hub</th><th>Company</th><th>Status</th><th>Jobs waiting</th><th>Stock (units)</th></tr>'+Object.entries(s.hubs).map(([h,v])=>`<tr><td>${h} ${esc(s.nodes[h].name)}</td><td>${esc(v.company_name)}</td><td class="${v.online?'ok':'bad'}">${v.online?'online':'offline'}</td><td>${v.pending_jobs}</td><td>${Object.entries(v.stock).map(([k,q])=>k.split('_')[0]+': '+q).join(', ')}</td></tr>`).join('')+'</table>';
+$('feed').innerHTML=s.decisions.map(d=>`<div><span class="tag">${esc(d.agent)}</span>${esc(d.explanation)}</div>`).join('');
+try{await drawMap()}catch(e){console.warn(e)}}
+setInterval(refresh,3000);login().catch(()=>{});
+</script></body></html>

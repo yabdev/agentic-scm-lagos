@@ -1,0 +1,10 @@
+25/137
+50/137
+75/137
+100/137
+125/137
+rules            intent=1.000 exact=1.000 slotF1=1.000 p50=0ms p95=0ms
+frontier         intent=1.000 exact=1.000 slotF1=1.000 p50=1312ms p95=1954ms
+frontier-first   intent=1.000 exact=1.000 slotF1=1.000 p50=1312ms p95=1954ms
+hybrid-frontier  intent=1.000 exact=1.000 slotF1=1.000 p50=0ms p95=0ms
+llm exit 0

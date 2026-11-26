@@ -1,0 +1,23 @@
+# secrets: the Anthropic key lives here and must never be committed
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# build output
+dist/
+
+# local models for the optional v1 comparison
+/models/
+
+# editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+{
+ "date": "2026-11-04",
+ "python": "3.13.16",
+ "passed": 51,
+ "failed": 0,
+ "seconds": 47.686,
+ "files": {
+  "test_api.py": {
+   "total": 14,
+   "passed": 14
+  },
+  "test_bus.py": {
+   "total": 4,
+   "passed": 4
+  },
+  "test_language.py": {
+   "total": 8,
+   "passed": 8
+  },
+  "test_models.py": {
+   "total": 6,
+   "passed": 6
+  },
+  "test_twin.py": {
+   "total": 19,
+   "passed": 19
+  }
+ }
+}

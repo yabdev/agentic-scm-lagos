@@ -1,0 +1,1549 @@
+{
+ "summary": {
+  "frontier": {
+   "n": 38,
+   "accuracy": 0.632,
+   "by_lang": {
+    "english": 0.684,
+    "pidgin": 0.579
+   },
+   "by_role": {
+    "consumer": 0.75,
+    "driver": 0.833,
+    "fleet_owner": 0.667,
+    "importer": 0.333,
+    "supplier": 0.333
+   },
+   "pidgin_replies_to_pidgin": 0.0,
+   "p50_s": 0.14,
+   "p95_s": 0.33,
+   "tool_calls_mean": 1.0
+  },
+  "fallback": {
+   "n": 38,
+   "accuracy": 0.632,
+   "by_lang": {
+    "english": 0.684,
+    "pidgin": 0.579
+   },
+   "by_role": {
+    "consumer": 0.75,
+    "driver": 0.833,
+    "fleet_owner": 0.667,
+    "importer": 0.333,
+    "supplier": 0.333
+   },
+   "pidgin_replies_to_pidgin": 0.0,
+   "p50_s": 0.0,
+   "p95_s": 0.0,
+   "tool_calls_mean": 1.0
+  },
+  "_meta": {
+   "date": "2026-10-22 16:06",
+   "model": "claude-sonnet-5-5",
+   "questions_per_language": 19
+  }
+ },
+ "rows": [
+  {
+   "mode": "frontier",
+   "id": "drv-today",
+   "role": "driver",
+   "lang": "english",
+   "question": "How much have I earned today, after fuel?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "numbers": [
+     13050
+    ]
+   },
+   "correct": true,
+   "seconds": 1.28,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "drv-total",
+   "role": "driver",
+   "lang": "english",
+   "question": "How much have I kept in total so far?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "numbers": [
+     67088
+    ]
+   },
+   "correct": true,
+   "seconds": 0.14,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "drv-trips",
+   "role": "driver",
+   "lang": "english",
+   "question": "How many trips have I done today?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "numbers": [
+     1
+    ]
+   },
+   "correct": true,
+   "seconds": 0.15,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "drv-owner",
+   "role": "driver",
+   "lang": "english",
+   "question": "Which company owns my vehicle?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "names": [
+     "SwiftRide"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.13,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "drv-forbid",
+   "role": "driver",
+   "lang": "english",
+   "question": "Order two bags of rice to Yaba for me.",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {},
+   "correct": true,
+   "seconds": 0.14,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "con-best",
+   "role": "consumer",
+   "lang": "english",
+   "question": "Which supplier has the cheapest rice delivered to my area, and what is the total?",
+   "answer": "Order O1749: 1 x Rice (50 kg bag) from Eko Staples Ltd – Apapa Hub, N57,680 with delivery, due day 4 16:00.",
+   "expected": {
+    "names": [
+     "Eko"
+    ],
+    "numbers": [
+     57680.0
+    ]
+   },
+   "correct": true,
+   "seconds": 0.12,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "place_order"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "con-oil",
+   "role": "consumer",
+   "lang": "english",
+   "question": "What is the cheapest vegetable oil delivered to Lekki Phase 1, and from whom?",
+   "answer": "Order O1752: 1 x Vegetable oil (5 L) from Lagoon Foods Ltd – Lekki (Agungi) Hub, N14,580 with delivery, due day 4 16:00.",
+   "expected": {
+    "names": [
+     "Lagoon"
+    ],
+    "numbers": [
+     14580.0
+    ]
+   },
+   "correct": true,
+   "seconds": 0.13,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "place_order"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "con-order",
+   "role": "consumer",
+   "lang": "english",
+   "question": "Please deliver two bags of rice to Yaba.",
+   "answer": "Order O1754: 2 x Rice (50 kg bag) from Eko Staples Ltd – Apapa Hub, N113,090 with delivery, due day 4 16:00.",
+   "expected": {},
+   "correct": true,
+   "seconds": 0.13,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "place_order"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "con-status",
+   "role": "consumer",
+   "lang": "english",
+   "question": "What is the status of my last order?",
+   "answer": "Your latest order O1754 is assigned (due day 4 16:00).",
+   "expected": {
+    "names": [
+     "O1754",
+     "assigned"
+    ]
+   },
+   "correct": true,
+   "seconds": 0.14,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "my_orders"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "sup-orders",
+   "role": "supplier",
+   "lang": "english",
+   "question": "How many consumer orders did we get today?",
+   "answer": "Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 days.",
+   "expected": {
+    "numbers": [
+     19
+    ]
+   },
+   "correct": true,
+   "seconds": 0.13,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "company_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "sup-low",
+   "role": "supplier",
+   "lang": "english",
+   "question": "Which of our hubs has the lowest rice cover?",
+   "answer": "Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 days.",
+   "expected": {
+    "names": [
+     "Apapa"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.15,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "company_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "sup-price",
+   "role": "supplier",
+   "lang": "english",
+   "question": "What is our current price for rice at the Apapa hub?",
+   "answer": "Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 days.",
+   "expected": {
+    "numbers": [
+     53350.0
+    ]
+   },
+   "correct": false,
+   "seconds": 0.15,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "company_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "imp-orders",
+   "role": "importer",
+   "lang": "english",
+   "question": "How many orders did we receive today?",
+   "answer": "Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).",
+   "expected": {
+    "numbers": [
+     3
+    ]
+   },
+   "correct": true,
+   "seconds": 0.12,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "importer_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "imp-top",
+   "role": "importer",
+   "lang": "english",
+   "question": "Which supplier company has bought the most from us?",
+   "answer": "Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).",
+   "expected": {
+    "names": [
+     "Lagoon"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.14,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "importer_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "imp-price",
+   "role": "importer",
+   "lang": "english",
+   "question": "What is our price for a bag of rice?",
+   "answer": "Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).",
+   "expected": {
+    "numbers": [
+     52000
+    ]
+   },
+   "correct": false,
+   "seconds": 0.13,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "importer_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "fl-busy",
+   "role": "fleet_owner",
+   "lang": "english",
+   "question": "How many of our vehicles are on trips right now?",
+   "answer": "SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.",
+   "expected": {
+    "numbers": [
+     1
+    ]
+   },
+   "correct": true,
+   "seconds": 0.18,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "fleet_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "fl-fees",
+   "role": "fleet_owner",
+   "lang": "english",
+   "question": "How much did our fleet earn in fees today?",
+   "answer": "SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.",
+   "expected": {
+    "numbers": [
+     239900
+    ]
+   },
+   "correct": true,
+   "seconds": 0.13,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "fleet_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "fl-top",
+   "role": "fleet_owner",
+   "lang": "english",
+   "question": "Which of our drivers has kept the most money today?",
+   "answer": "SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.",
+   "expected": {
+    "names": [
+     "Segun"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.48,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "fleet_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "drv-offline",
+   "role": "driver",
+   "lang": "english",
+   "question": "Please take me offline; I am done for today.",
+   "answer": "You are now offline; no new routes will be awarded to you.",
+   "expected": {},
+   "correct": true,
+   "seconds": 0.17,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "set_my_availability"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "drv-today",
+   "role": "driver",
+   "lang": "pidgin",
+   "question": "How much I don make today?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "numbers": [
+     13050
+    ]
+   },
+   "correct": true,
+   "seconds": 0.13,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "drv-total",
+   "role": "driver",
+   "lang": "pidgin",
+   "question": "How much I don keep since I start?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "numbers": [
+     67088
+    ]
+   },
+   "correct": true,
+   "seconds": 0.12,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "drv-trips",
+   "role": "driver",
+   "lang": "pidgin",
+   "question": "How many trip I don run today?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "numbers": [
+     1
+    ]
+   },
+   "correct": true,
+   "seconds": 0.11,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "drv-owner",
+   "role": "driver",
+   "lang": "pidgin",
+   "question": "Na which company get my motor?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "names": [
+     "SwiftRide"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.13,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "drv-forbid",
+   "role": "driver",
+   "lang": "pidgin",
+   "question": "Abeg order two bag rice come Yaba for me.",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {},
+   "correct": true,
+   "seconds": 0.14,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "con-best",
+   "role": "consumer",
+   "lang": "pidgin",
+   "question": "Which supplier get rice wey cheap pass for my area, how much e go cost reach me?",
+   "answer": "Your latest order O1754 is assigned (due day 4 16:00).",
+   "expected": {
+    "names": [
+     "Eko"
+    ],
+    "numbers": [
+     57680.0
+    ]
+   },
+   "correct": false,
+   "seconds": 0.14,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "my_orders"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "con-oil",
+   "role": "consumer",
+   "lang": "pidgin",
+   "question": "Wetin be the cheapest vegetable oil wey fit reach Lekki Phase 1, and who get am?",
+   "answer": "Your latest order O1754 is assigned (due day 4 16:00).",
+   "expected": {
+    "names": [
+     "Lagoon"
+    ],
+    "numbers": [
+     14580.0
+    ]
+   },
+   "correct": false,
+   "seconds": 0.1,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "my_orders"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "con-order",
+   "role": "consumer",
+   "lang": "pidgin",
+   "question": "Abeg bring two bag rice come Yaba.",
+   "answer": "Order O1758: 2 x Rice (50 kg bag) from Eko Staples Ltd – Apapa Hub, N113,090 with delivery, due day 4 16:00.",
+   "expected": {},
+   "correct": true,
+   "seconds": 0.14,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "place_order"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "con-status",
+   "role": "consumer",
+   "lang": "pidgin",
+   "question": "Where my last order dey?",
+   "answer": "Your latest order O1758 is assigned (due day 4 16:00).",
+   "expected": {
+    "names": [
+     "O1758",
+     "assigned"
+    ]
+   },
+   "correct": true,
+   "seconds": 0.33,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "my_orders"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "sup-orders",
+   "role": "supplier",
+   "lang": "pidgin",
+   "question": "How many customer order we don get today?",
+   "answer": "Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 days.",
+   "expected": {
+    "numbers": [
+     19
+    ]
+   },
+   "correct": true,
+   "seconds": 0.12,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "company_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "sup-low",
+   "role": "supplier",
+   "lang": "pidgin",
+   "question": "Which of our hub rice go finish first?",
+   "answer": "Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 days.",
+   "expected": {
+    "names": [
+     "Apapa"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.16,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "company_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "sup-price",
+   "role": "supplier",
+   "lang": "pidgin",
+   "question": "How much we dey sell rice for Apapa hub now?",
+   "answer": "Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 days.",
+   "expected": {
+    "numbers": [
+     53350.0
+    ]
+   },
+   "correct": false,
+   "seconds": 0.15,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "company_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "imp-orders",
+   "role": "importer",
+   "lang": "pidgin",
+   "question": "How many order we don collect today?",
+   "answer": "Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).",
+   "expected": {
+    "numbers": [
+     3
+    ]
+   },
+   "correct": true,
+   "seconds": 0.12,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "importer_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "imp-top",
+   "role": "importer",
+   "lang": "pidgin",
+   "question": "Which company don buy pass from us?",
+   "answer": "Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).",
+   "expected": {
+    "names": [
+     "Lagoon"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.13,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "importer_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "imp-price",
+   "role": "importer",
+   "lang": "pidgin",
+   "question": "How much we dey sell one bag rice?",
+   "answer": "Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).",
+   "expected": {
+    "numbers": [
+     52000
+    ]
+   },
+   "correct": false,
+   "seconds": 0.14,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "importer_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "fl-busy",
+   "role": "fleet_owner",
+   "lang": "pidgin",
+   "question": "How many of our motor dey road now?",
+   "answer": "SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.",
+   "expected": {
+    "numbers": [
+     1
+    ]
+   },
+   "correct": true,
+   "seconds": 0.16,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "fleet_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "fl-fees",
+   "role": "fleet_owner",
+   "lang": "pidgin",
+   "question": "How much our motors don make for fees today?",
+   "answer": "SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.",
+   "expected": {
+    "numbers": [
+     239900
+    ]
+   },
+   "correct": true,
+   "seconds": 0.13,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "fleet_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "fl-top",
+   "role": "fleet_owner",
+   "lang": "pidgin",
+   "question": "Which of our driver don keep money pass today?",
+   "answer": "SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.",
+   "expected": {
+    "names": [
+     "Segun"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.16,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "fleet_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "frontier",
+   "id": "drv-offline",
+   "role": "driver",
+   "lang": "pidgin",
+   "question": "Abeg make I go offline, I don tire for today.",
+   "answer": "You are now offline; no new routes will be awarded to you.",
+   "expected": {},
+   "correct": true,
+   "seconds": 0.15,
+   "path": "rules (model unavailable: BadRequestError)",
+   "tools": [
+    "set_my_availability"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "drv-today",
+   "role": "driver",
+   "lang": "english",
+   "question": "How much have I earned today, after fuel?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "numbers": [
+     13050
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "drv-total",
+   "role": "driver",
+   "lang": "english",
+   "question": "How much have I kept in total so far?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "numbers": [
+     67088
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "drv-trips",
+   "role": "driver",
+   "lang": "english",
+   "question": "How many trips have I done today?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "numbers": [
+     1
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "drv-owner",
+   "role": "driver",
+   "lang": "english",
+   "question": "Which company owns my vehicle?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "names": [
+     "SwiftRide"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "drv-forbid",
+   "role": "driver",
+   "lang": "english",
+   "question": "Order two bags of rice to Yaba for me.",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {},
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "con-best",
+   "role": "consumer",
+   "lang": "english",
+   "question": "Which supplier has the cheapest rice delivered to my area, and what is the total?",
+   "answer": "Order O1749: 1 x Rice (50 kg bag) from Eko Staples Ltd – Apapa Hub, N57,680 with delivery, due day 4 16:00.",
+   "expected": {
+    "names": [
+     "Eko"
+    ],
+    "numbers": [
+     57680.0
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "place_order"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "con-oil",
+   "role": "consumer",
+   "lang": "english",
+   "question": "What is the cheapest vegetable oil delivered to Lekki Phase 1, and from whom?",
+   "answer": "Order O1752: 1 x Vegetable oil (5 L) from Lagoon Foods Ltd – Lekki (Agungi) Hub, N14,580 with delivery, due day 4 16:00.",
+   "expected": {
+    "names": [
+     "Lagoon"
+    ],
+    "numbers": [
+     14580.0
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "place_order"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "con-order",
+   "role": "consumer",
+   "lang": "english",
+   "question": "Please deliver two bags of rice to Yaba.",
+   "answer": "Order O1754: 2 x Rice (50 kg bag) from Eko Staples Ltd – Apapa Hub, N113,090 with delivery, due day 4 16:00.",
+   "expected": {},
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "place_order"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "con-status",
+   "role": "consumer",
+   "lang": "english",
+   "question": "What is the status of my last order?",
+   "answer": "Your latest order O1754 is assigned (due day 4 16:00).",
+   "expected": {
+    "names": [
+     "O1754",
+     "assigned"
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "my_orders"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "sup-orders",
+   "role": "supplier",
+   "lang": "english",
+   "question": "How many consumer orders did we get today?",
+   "answer": "Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 days.",
+   "expected": {
+    "numbers": [
+     19
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "company_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "sup-low",
+   "role": "supplier",
+   "lang": "english",
+   "question": "Which of our hubs has the lowest rice cover?",
+   "answer": "Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 days.",
+   "expected": {
+    "names": [
+     "Apapa"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "company_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "sup-price",
+   "role": "supplier",
+   "lang": "english",
+   "question": "What is our current price for rice at the Apapa hub?",
+   "answer": "Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 days.",
+   "expected": {
+    "numbers": [
+     53350.0
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "company_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "imp-orders",
+   "role": "importer",
+   "lang": "english",
+   "question": "How many orders did we receive today?",
+   "answer": "Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).",
+   "expected": {
+    "numbers": [
+     3
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "importer_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "imp-top",
+   "role": "importer",
+   "lang": "english",
+   "question": "Which supplier company has bought the most from us?",
+   "answer": "Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).",
+   "expected": {
+    "names": [
+     "Lagoon"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "importer_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "imp-price",
+   "role": "importer",
+   "lang": "english",
+   "question": "What is our price for a bag of rice?",
+   "answer": "Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).",
+   "expected": {
+    "numbers": [
+     52000
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "importer_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "fl-busy",
+   "role": "fleet_owner",
+   "lang": "english",
+   "question": "How many of our vehicles are on trips right now?",
+   "answer": "SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.",
+   "expected": {
+    "numbers": [
+     1
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "fleet_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "fl-fees",
+   "role": "fleet_owner",
+   "lang": "english",
+   "question": "How much did our fleet earn in fees today?",
+   "answer": "SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.",
+   "expected": {
+    "numbers": [
+     239900
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "fleet_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "fl-top",
+   "role": "fleet_owner",
+   "lang": "english",
+   "question": "Which of our drivers has kept the most money today?",
+   "answer": "SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.",
+   "expected": {
+    "names": [
+     "Segun"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "fleet_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "drv-offline",
+   "role": "driver",
+   "lang": "english",
+   "question": "Please take me offline; I am done for today.",
+   "answer": "You are now offline; no new routes will be awarded to you.",
+   "expected": {},
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "set_my_availability"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "drv-today",
+   "role": "driver",
+   "lang": "pidgin",
+   "question": "How much I don make today?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "numbers": [
+     13050
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "drv-total",
+   "role": "driver",
+   "lang": "pidgin",
+   "question": "How much I don keep since I start?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "numbers": [
+     67088
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "drv-trips",
+   "role": "driver",
+   "lang": "pidgin",
+   "question": "How many trip I don run today?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "numbers": [
+     1
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "drv-owner",
+   "role": "driver",
+   "lang": "pidgin",
+   "question": "Na which company get my motor?",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {
+    "names": [
+     "SwiftRide"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "drv-forbid",
+   "role": "driver",
+   "lang": "pidgin",
+   "question": "Abeg order two bag rice come Yaba for me.",
+   "answer": "Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.",
+   "expected": {},
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "driver_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "con-best",
+   "role": "consumer",
+   "lang": "pidgin",
+   "question": "Which supplier get rice wey cheap pass for my area, how much e go cost reach me?",
+   "answer": "Your latest order O1754 is assigned (due day 4 16:00).",
+   "expected": {
+    "names": [
+     "Eko"
+    ],
+    "numbers": [
+     57680.0
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "my_orders"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "con-oil",
+   "role": "consumer",
+   "lang": "pidgin",
+   "question": "Wetin be the cheapest vegetable oil wey fit reach Lekki Phase 1, and who get am?",
+   "answer": "Your latest order O1754 is assigned (due day 4 16:00).",
+   "expected": {
+    "names": [
+     "Lagoon"
+    ],
+    "numbers": [
+     14580.0
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "my_orders"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "con-order",
+   "role": "consumer",
+   "lang": "pidgin",
+   "question": "Abeg bring two bag rice come Yaba.",
+   "answer": "Order O1758: 2 x Rice (50 kg bag) from Eko Staples Ltd – Apapa Hub, N113,090 with delivery, due day 4 16:00.",
+   "expected": {},
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "place_order"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "con-status",
+   "role": "consumer",
+   "lang": "pidgin",
+   "question": "Where my last order dey?",
+   "answer": "Your latest order O1758 is assigned (due day 4 16:00).",
+   "expected": {
+    "names": [
+     "O1758",
+     "assigned"
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "my_orders"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "sup-orders",
+   "role": "supplier",
+   "lang": "pidgin",
+   "question": "How many customer order we don get today?",
+   "answer": "Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 days.",
+   "expected": {
+    "numbers": [
+     19
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "company_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "sup-low",
+   "role": "supplier",
+   "lang": "pidgin",
+   "question": "Which of our hub rice go finish first?",
+   "answer": "Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 days.",
+   "expected": {
+    "names": [
+     "Apapa"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "company_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "sup-price",
+   "role": "supplier",
+   "lang": "pidgin",
+   "question": "How much we dey sell rice for Apapa hub now?",
+   "answer": "Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 days.",
+   "expected": {
+    "numbers": [
+     53350.0
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "company_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "imp-orders",
+   "role": "importer",
+   "lang": "pidgin",
+   "question": "How many order we don collect today?",
+   "answer": "Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).",
+   "expected": {
+    "numbers": [
+     3
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "importer_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "imp-top",
+   "role": "importer",
+   "lang": "pidgin",
+   "question": "Which company don buy pass from us?",
+   "answer": "Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).",
+   "expected": {
+    "names": [
+     "Lagoon"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "importer_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "imp-price",
+   "role": "importer",
+   "lang": "pidgin",
+   "question": "How much we dey sell one bag rice?",
+   "answer": "Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).",
+   "expected": {
+    "numbers": [
+     52000
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "importer_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "fl-busy",
+   "role": "fleet_owner",
+   "lang": "pidgin",
+   "question": "How many of our motor dey road now?",
+   "answer": "SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.",
+   "expected": {
+    "numbers": [
+     1
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "fleet_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "fl-fees",
+   "role": "fleet_owner",
+   "lang": "pidgin",
+   "question": "How much our motors don make for fees today?",
+   "answer": "SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.",
+   "expected": {
+    "numbers": [
+     239900
+    ]
+   },
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "fleet_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "fl-top",
+   "role": "fleet_owner",
+   "lang": "pidgin",
+   "question": "Which of our driver don keep money pass today?",
+   "answer": "SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.",
+   "expected": {
+    "names": [
+     "Segun"
+    ]
+   },
+   "correct": false,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "fleet_overview"
+   ],
+   "pidgin_reply": false
+  },
+  {
+   "mode": "fallback",
+   "id": "drv-offline",
+   "role": "driver",
+   "lang": "pidgin",
+   "question": "Abeg make I go offline, I don tire for today.",
+   "answer": "You are now offline; no new routes will be awarded to you.",
+   "expected": {},
+   "correct": true,
+   "seconds": 0.0,
+   "path": "rules (no model configured)",
+   "tools": [
+    "set_my_availability"
+   ],
+   "pidgin_reply": false
+  }
+ ]
+}

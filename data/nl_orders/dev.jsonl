@@ -1,0 +1,40 @@
+{"id": "d001", "lang": "en", "text": "Deliver one bag of rice to Oshodi", "intent": "place_order", "sku": "rice_50kg", "qty": 1, "zone": "R02", "order_id": null}
+{"id": "d002", "lang": "en", "text": "I need two cartons of noodles in Yaba", "intent": "place_order", "sku": "noodles_carton", "qty": 2, "zone": "R06", "order_id": null}
+{"id": "d003", "lang": "en", "text": "Send 3 bags of pure water to Lekki", "intent": "place_order", "sku": "water_bag", "qty": 3, "zone": "R17", "order_id": null}
+{"id": "d004", "lang": "en", "text": "Order a pack of detergent for Ketu", "intent": "place_order", "sku": "detergent_pack", "qty": 1, "zone": "R10", "order_id": null}
+{"id": "d005", "lang": "en", "text": "Please bring two baskets of tomatoes to Agege", "intent": "place_order", "sku": "tomato_basket", "qty": 2, "zone": "R08", "order_id": null}
+{"id": "d006", "lang": "en", "text": "One vegetable oil to Festac please", "intent": "place_order", "sku": "veg_oil_5l", "qty": 1, "zone": "R13", "order_id": null}
+{"id": "d007", "lang": "pcm", "text": "Abeg bring three bag rice come Ojota", "intent": "place_order", "sku": "rice_50kg", "qty": 3, "zone": "R20", "order_id": null}
+{"id": "d008", "lang": "pcm", "text": "I wan two carton indomie for Ogba", "intent": "place_order", "sku": "noodles_carton", "qty": 2, "zone": "R19", "order_id": null}
+{"id": "d009", "lang": "pcm", "text": "Make una send one basket tomato come Mushin", "intent": "place_order", "sku": "tomato_basket", "qty": 1, "zone": "R11", "order_id": null}
+{"id": "d010", "lang": "pcm", "text": "Carry two oil come Egbeda abeg", "intent": "place_order", "sku": "veg_oil_5l", "qty": 2, "zone": "R15", "order_id": null}
+{"id": "d011", "lang": "pcm", "text": "Abeg one bag pure water for Ikotun", "intent": "place_order", "sku": "water_bag", "qty": 1, "zone": "R14", "order_id": null}
+{"id": "d012", "lang": "mix", "text": "2 detergent @ alaba pls", "intent": "place_order", "sku": "detergent_pack", "qty": 2, "zone": "R05", "order_id": null}
+{"id": "d013", "lang": "mix", "text": "rice x1 lagos island", "intent": "place_order", "sku": "rice_50kg", "qty": 1, "zone": "R03", "order_id": null}
+{"id": "d014", "lang": "en", "text": "Where is order O501?", "intent": "track_order", "sku": null, "qty": null, "zone": null, "order_id": "O501"}
+{"id": "d015", "lang": "en", "text": "Track my order 640", "intent": "track_order", "sku": null, "qty": null, "zone": null, "order_id": "O640"}
+{"id": "d016", "lang": "pcm", "text": "My order O501 don reach?", "intent": "track_order", "sku": null, "qty": null, "zone": null, "order_id": "O501"}
+{"id": "d017", "lang": "pcm", "text": "Where my order 640 dey?", "intent": "track_order", "sku": null, "qty": null, "zone": null, "order_id": "O640"}
+{"id": "d018", "lang": "pcm", "text": "The thing wey I order never come", "intent": "track_order", "sku": null, "qty": null, "zone": null, "order_id": null}
+{"id": "d019", "lang": "mix", "text": "status O902", "intent": "track_order", "sku": null, "qty": null, "zone": null, "order_id": "O902"}
+{"id": "d020", "lang": "en", "text": "Cancel order O501", "intent": "cancel_order", "sku": null, "qty": null, "zone": null, "order_id": "O501"}
+{"id": "d021", "lang": "en", "text": "Please cancel my order 640", "intent": "cancel_order", "sku": null, "qty": null, "zone": null, "order_id": "O640"}
+{"id": "d022", "lang": "pcm", "text": "Abeg cancel order O902", "intent": "cancel_order", "sku": null, "qty": null, "zone": null, "order_id": "O902"}
+{"id": "d023", "lang": "pcm", "text": "I no want am again, cancel my order", "intent": "cancel_order", "sku": null, "qty": null, "zone": null, "order_id": null}
+{"id": "d024", "lang": "mix", "text": "cancel 1111 pls", "intent": "cancel_order", "sku": null, "qty": null, "zone": null, "order_id": "O1111"}
+{"id": "d025", "lang": "en", "text": "Do you have rice at Ikorodu?", "intent": "check_stock", "sku": "rice_50kg", "qty": null, "zone": "R09", "order_id": null}
+{"id": "d026", "lang": "en", "text": "Is oil available in Ajah?", "intent": "check_stock", "sku": "veg_oil_5l", "qty": null, "zone": "R16", "order_id": null}
+{"id": "d027", "lang": "pcm", "text": "Una get indomie for Ojuelegba?", "intent": "check_stock", "sku": "noodles_carton", "qty": null, "zone": "R12", "order_id": null}
+{"id": "d028", "lang": "pcm", "text": "Tomato dey for Computer Village?", "intent": "check_stock", "sku": "tomato_basket", "qty": null, "zone": "R07", "order_id": null}
+{"id": "d029", "lang": "pcm", "text": "Pure water dey for Victoria Island?", "intent": "check_stock", "sku": "water_bag", "qty": null, "zone": "R18", "order_id": null}
+{"id": "d030", "lang": "mix", "text": "detergent in stock @ ikoyi?", "intent": "check_stock", "sku": "detergent_pack", "qty": null, "zone": "R04", "order_id": null}
+{"id": "d031", "lang": "en", "text": "Need rice", "intent": "place_order", "sku": "rice_50kg", "qty": null, "zone": null, "order_id": null}
+{"id": "d032", "lang": "pcm", "text": "I wan buy oil", "intent": "place_order", "sku": "veg_oil_5l", "qty": null, "zone": null, "order_id": null}
+{"id": "d033", "lang": "en", "text": "Do you have water?", "intent": "check_stock", "sku": "water_bag", "qty": null, "zone": null, "order_id": null}
+{"id": "d034", "lang": "pcm", "text": "Abeg check where my tomato dey", "intent": "track_order", "sku": null, "qty": null, "zone": null, "order_id": null}
+{"id": "d035", "lang": "en", "text": "Three cartons of noodles to Mile 12 market please", "intent": "place_order", "sku": "noodles_carton", "qty": 3, "zone": "R01", "order_id": null}
+{"id": "d036", "lang": "pcm", "text": "Send one pack omo come Lekki", "intent": "place_order", "sku": "detergent_pack", "qty": 1, "zone": "R17", "order_id": null}
+{"id": "d037", "lang": "en", "text": "How many baskets of tomatoes do you have at Ketu?", "intent": "check_stock", "sku": "tomato_basket", "qty": null, "zone": "R10", "order_id": null}
+{"id": "d038", "lang": "pcm", "text": "Make una stop order 640, I no need am", "intent": "cancel_order", "sku": null, "qty": null, "zone": null, "order_id": "O640"}
+{"id": "d039", "lang": "en", "text": "When will my order O902 be delivered?", "intent": "track_order", "sku": null, "qty": null, "zone": null, "order_id": "O902"}
+{"id": "d040", "lang": "pcm", "text": "Wetin una get for Oshodi?", "intent": "check_stock", "sku": null, "qty": null, "zone": "R02", "order_id": null}

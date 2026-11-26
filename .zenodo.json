@@ -1,0 +1,10 @@
+{
+  "title": "Agentic supply chain for smart cities: a Lagos marketplace proof of concept (code, configuration and per-run results)",
+  "upload_type": "software",
+  "version": "2.1",
+  "description": "Source code, configuration, tests, experiment scripts and raw per-run results of an MSc project at the University of Lagos: an agentic supply-chain marketplace for Lagos (consumer, supplier, importer, inventory, fleet and driver agents connected through an orchestrator over a SimPy digital model), evaluated against a non-agentic baseline and four ablations in 2,080 simulation runs.",
+  "creators": [{"name": "Ibeh, Jude Kelechi", "affiliation": "University of Lagos"}],
+  "license": "MIT",
+  "keywords": ["agentic AI", "digital twin", "supply chain", "smart city", "multi-agent systems", "Lagos"],
+  "access_right": "open"
+}

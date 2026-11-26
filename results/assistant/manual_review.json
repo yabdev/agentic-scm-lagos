@@ -1,0 +1,12 @@
+{
+ "note": "Manual review of every frontier-model answer in assistant_results.json (22 October 2026). The automatic score checks that expected names and numbers appear in the answer; these entries override it where a reader would judge the answer differently. analysis_v2.py applies them and reports both the automatic and the reviewed accuracy.",
+ "overrides": [
+  {
+   "mode": "frontier",
+   "id": "sup-low",
+   "lang": "pidgin",
+   "correct": false,
+   "reason": "The answer first names the wrong hub (Ojodu Berger) as running out first and only corrects itself in its last line; the automatic check credited it because 'Apapa' appears."
+  }
+ ]
+}

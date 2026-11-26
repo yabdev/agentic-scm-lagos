@@ -1,0 +1,3701 @@
+[
+ {
+  "id": "t001",
+  "lang": "en",
+  "text": "Please deliver two bags of rice to Mile 12",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "ms": 3134.602650999966
+ },
+ {
+  "id": "t002",
+  "lang": "en",
+  "text": "I need 3 cartons of noodles at Oshodi",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "ms": 1044.2938470000058
+ },
+ {
+  "id": "t003",
+  "lang": "en",
+  "text": "Send one 5 litre vegetable oil to Ikoyi please",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "ms": 1449.017480000009
+ },
+ {
+  "id": "t004",
+  "lang": "en",
+  "text": "Can I order a basket of tomatoes for delivery to Yaba?",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": "R06",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": "R06",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": "R06",
+   "order_id": null
+  },
+  "ms": 1374.4570020000424
+ },
+ {
+  "id": "t005",
+  "lang": "en",
+  "text": "Order 2 bags of pure water to Computer Village",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R07",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R07",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R07",
+   "order_id": null
+  },
+  "ms": 1454.3469679999816
+ },
+ {
+  "id": "t006",
+  "lang": "en",
+  "text": "I would like three packs of detergent delivered in Agege",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "ms": 1290.1537829999938
+ },
+ {
+  "id": "t007",
+  "lang": "en",
+  "text": "Deliver one bag of rice to my shop in Ikorodu",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  },
+  "ms": 1300.099510999985
+ },
+ {
+  "id": "t008",
+  "lang": "en",
+  "text": "Two kegs of vegetable oil to Ketu, thanks",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  },
+  "ms": 1506.4185690000045
+ },
+ {
+  "id": "t009",
+  "lang": "en",
+  "text": "Kindly bring 1 carton of noodles to Mushin market",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R11",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R11",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R11",
+   "order_id": null
+  },
+  "ms": 1352.1866570000043
+ },
+ {
+  "id": "t010",
+  "lang": "en",
+  "text": "Get me two baskets of tomato at Ojuelegba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R12",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R12",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R12",
+   "order_id": null
+  },
+  "ms": 1371.912148999968
+ },
+ {
+  "id": "t011",
+  "lang": "en",
+  "text": "I want to buy 3 bags of sachet water, Festac Town",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R13",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R13",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R13",
+   "order_id": null
+  },
+  "ms": 1457.1279970000433
+ },
+ {
+  "id": "t012",
+  "lang": "en",
+  "text": "Please send washing powder, 2 packs, to Ikotun",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R14",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R14",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R14",
+   "order_id": null
+  },
+  "ms": 1055.6580059999874
+ },
+ {
+  "id": "t013",
+  "lang": "en",
+  "text": "Need a 50kg bag of rice in Egbeda today",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R15",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R15",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R15",
+   "order_id": null
+  },
+  "ms": 1404.2095979999658
+ },
+ {
+  "id": "t014",
+  "lang": "en",
+  "text": "Deliver 3 bottles of cooking oil to Ajah",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R16",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R16",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R16",
+   "order_id": null
+  },
+  "ms": 2811.9234339999934
+ },
+ {
+  "id": "t015",
+  "lang": "en",
+  "text": "One carton of Indomie to Lekki Phase 1 please",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "ms": 1123.479132
+ },
+ {
+  "id": "t016",
+  "lang": "en",
+  "text": "I'd like two baskets of fresh tomatoes delivered to Victoria Island",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "ms": 1331.1141840000005
+ },
+ {
+  "id": "t017",
+  "lang": "en",
+  "text": "Could you deliver 1 bag of water to Ogba?",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R19",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R19",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R19",
+   "order_id": null
+  },
+  "ms": 1073.1445180000492
+ },
+ {
+  "id": "t018",
+  "lang": "en",
+  "text": "3 packs of detergent to Ojota",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R20",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R20",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R20",
+   "order_id": null
+  },
+  "ms": 1102.5877229999992
+ },
+ {
+  "id": "t019",
+  "lang": "en",
+  "text": "Place an order for two rice bags, Lagos Island",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R03",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R03",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R03",
+   "order_id": null
+  },
+  "ms": 1893.7659459999736
+ },
+ {
+  "id": "t020",
+  "lang": "en",
+  "text": "I need oil, one gallon, at Alaba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "ms": 1165.9161669999776
+ },
+ {
+  "id": "t021",
+  "lang": "en",
+  "text": "Buy three cartons of noodles for me",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1163.116021999997
+ },
+ {
+  "id": "t022",
+  "lang": "en",
+  "text": "I want to order tomatoes",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1437.3008410000239
+ },
+ {
+  "id": "t023",
+  "lang": "en",
+  "text": "Send rice to Ketu",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "ms": 970.4461349999747
+ },
+ {
+  "id": "t024",
+  "lang": "en",
+  "text": "Please I need two bags of pure water urgently at VI",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "ms": 1394.9289970000223
+ },
+ {
+  "id": "t025",
+  "lang": "en",
+  "text": "Deliver a pack of detergent to Surulere, Ojuelegba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "ms": 1691.050708999967
+ },
+ {
+  "id": "t026",
+  "lang": "en",
+  "text": "Order one bag of rice and deliver to Alaba market",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "ms": 1596.7033290000359
+ },
+ {
+  "id": "t027",
+  "lang": "en",
+  "text": "Three baskets of tomatoes to Mile 12 market",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 3,
+   "zone": "R01",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 3,
+   "zone": "R01",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 3,
+   "zone": "R01",
+   "order_id": null
+  },
+  "ms": 1761.53459599999
+ },
+ {
+  "id": "t028",
+  "lang": "en",
+  "text": "Two cartons of noodles, delivery to Egbeda",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 2,
+   "zone": "R15",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 2,
+   "zone": "R15",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 2,
+   "zone": "R15",
+   "order_id": null
+  },
+  "ms": 1388.7013579999916
+ },
+ {
+  "id": "t029",
+  "lang": "en",
+  "text": "I'll take 1 vegetable oil for Ikeja Computer Village",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R07",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R07",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R07",
+   "order_id": null
+  },
+  "ms": 1876.5891520000082
+ },
+ {
+  "id": "t030",
+  "lang": "en",
+  "text": "Need 2 sachet water bags in Ajah",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R16",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R16",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R16",
+   "order_id": null
+  },
+  "ms": 1100.7870880000041
+ },
+ {
+  "id": "t031",
+  "lang": "pcm",
+  "text": "Abeg bring two bag of rice come Mile 12",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "ms": 1791.6488810000146
+ },
+ {
+  "id": "t032",
+  "lang": "pcm",
+  "text": "I wan buy 3 carton of indomie, make una deliver am Oshodi",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "ms": 1265.1242149999575
+ },
+ {
+  "id": "t033",
+  "lang": "pcm",
+  "text": "Make una send one oil come Ikoyi",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "ms": 1307.4057649999986
+ },
+ {
+  "id": "t034",
+  "lang": "pcm",
+  "text": "Abeg I need basket of tomato for Yaba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": "R06",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": "R06",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": "R06",
+   "order_id": null
+  },
+  "ms": 1799.330201000032
+ },
+ {
+  "id": "t035",
+  "lang": "pcm",
+  "text": "Carry two bag pure water come Computer Village",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R07",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R07",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R07",
+   "order_id": null
+  },
+  "ms": 1222.8645750000169
+ },
+ {
+  "id": "t036",
+  "lang": "pcm",
+  "text": "I wan three pack of detergent for Agege abeg",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "ms": 1344.564900000023
+ },
+ {
+  "id": "t037",
+  "lang": "pcm",
+  "text": "Bring one bag rice come my shop for Ikorodu",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  },
+  "ms": 1080.672887999981
+ },
+ {
+  "id": "t038",
+  "lang": "pcm",
+  "text": "Abeg send two oil come Ketu sharp sharp",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  },
+  "ms": 1383.5975260000168
+ },
+ {
+  "id": "t039",
+  "lang": "pcm",
+  "text": "Make una bring one carton indomie for Mushin",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R11",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R11",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R11",
+   "order_id": null
+  },
+  "ms": 2293.6806089999777
+ },
+ {
+  "id": "t040",
+  "lang": "pcm",
+  "text": "I wan two basket tomato for Ojuelegba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R12",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R12",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R12",
+   "order_id": null
+  },
+  "ms": 1007.3190859999954
+ },
+ {
+  "id": "t041",
+  "lang": "pcm",
+  "text": "Abeg deliver three bag of water for Festac",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R13",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R13",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R13",
+   "order_id": null
+  },
+  "ms": 1091.65576099997
+ },
+ {
+  "id": "t042",
+  "lang": "pcm",
+  "text": "I need two pack of washing powder for Ikotun",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R14",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R14",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R14",
+   "order_id": null
+  },
+  "ms": 1078.1736299999807
+ },
+ {
+  "id": "t043",
+  "lang": "pcm",
+  "text": "Send one bag of rice come Egbeda abeg",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R15",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R15",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R15",
+   "order_id": null
+  },
+  "ms": 1408.7357799999722
+ },
+ {
+  "id": "t044",
+  "lang": "pcm",
+  "text": "Make una carry three oil come Ajah",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R16",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R16",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R16",
+   "order_id": null
+  },
+  "ms": 1116.961482000022
+ },
+ {
+  "id": "t045",
+  "lang": "pcm",
+  "text": "Abeg one carton indomie for Lekki",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "ms": 1226.0553340000229
+ },
+ {
+  "id": "t046",
+  "lang": "pcm",
+  "text": "I wan make una bring two basket of tomato come VI",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "ms": 1037.4701150000192
+ },
+ {
+  "id": "t047",
+  "lang": "pcm",
+  "text": "Bring one bag pure water come Ogba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R19",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R19",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R19",
+   "order_id": null
+  },
+  "ms": 1954.0885950000302
+ },
+ {
+  "id": "t048",
+  "lang": "pcm",
+  "text": "Three pack detergent for Ojota abeg",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R20",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R20",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R20",
+   "order_id": null
+  },
+  "ms": 1149.2354040000237
+ },
+ {
+  "id": "t049",
+  "lang": "pcm",
+  "text": "Abeg make una send two bag rice go Lagos Island",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R03",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R03",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R03",
+   "order_id": null
+  },
+  "ms": 1279.2917870000338
+ },
+ {
+  "id": "t050",
+  "lang": "pcm",
+  "text": "I wan buy oil, just one, for Alaba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "ms": 1579.0449630000012
+ },
+ {
+  "id": "t051",
+  "lang": "pcm",
+  "text": "Abeg I wan order three carton of noodles",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1015.9333120000156
+ },
+ {
+  "id": "t052",
+  "lang": "pcm",
+  "text": "I wan buy tomato",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1065.7682199999954
+ },
+ {
+  "id": "t053",
+  "lang": "pcm",
+  "text": "Make una send rice come Ketu",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "ms": 2650.654883999948
+ },
+ {
+  "id": "t054",
+  "lang": "pcm",
+  "text": "Na two bag pure water I need for Victoria Island, abeg quick",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "ms": 1559.4322979999902
+ },
+ {
+  "id": "t055",
+  "lang": "pcm",
+  "text": "Abeg bring one pack of omo for Ojuelegba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "ms": 1556.1261690000379
+ },
+ {
+  "id": "t056",
+  "lang": "mix",
+  "text": "pls 2 bags rice @ mile12",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "ms": 1197.367894000024
+ },
+ {
+  "id": "t057",
+  "lang": "mix",
+  "text": "Need 3 ctns indomie oshodi asap",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "ms": 1421.470118000002
+ },
+ {
+  "id": "t058",
+  "lang": "mix",
+  "text": "abeg 1 oil to ikoyi",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "ms": 995.4698500000063
+ },
+ {
+  "id": "t059",
+  "lang": "mix",
+  "text": "tomatoes x2 basket - festac",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R13",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R13",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R13",
+   "order_id": null
+  },
+  "ms": 1354.9891019999905
+ },
+ {
+  "id": "t060",
+  "lang": "mix",
+  "text": "Order: pure water 3 bags, delivery Ogba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R19",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R19",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R19",
+   "order_id": null
+  },
+  "ms": 1442.5057849999803
+ },
+ {
+  "id": "t061",
+  "lang": "mix",
+  "text": "I wan order 2 detergent, deliver to Ajah pls",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R16",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R16",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R16",
+   "order_id": null
+  },
+  "ms": 1028.8209759999631
+ },
+ {
+  "id": "t062",
+  "lang": "mix",
+  "text": "one rice bag Ikotun",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R14",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R14",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R14",
+   "order_id": null
+  },
+  "ms": 1309.5983549999914
+ },
+ {
+  "id": "t063",
+  "lang": "mix",
+  "text": "Kindly supply two cartons noodles, Yaba branch",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 2,
+   "zone": "R06",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 2,
+   "zone": "R06",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 2,
+   "zone": "R06",
+   "order_id": null
+  },
+  "ms": 1061.7265669999938
+ },
+ {
+  "id": "t064",
+  "lang": "mix",
+  "text": "Abeg I need 3 oil for my shop for Agege, deliver today",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "ms": 1079.871321999974
+ },
+ {
+  "id": "t065",
+  "lang": "mix",
+  "text": "pure water 1 bag to Lekki pls",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "ms": 1385.0940349999519
+ },
+ {
+  "id": "t066",
+  "lang": "en",
+  "text": "Where is my order O1043?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "ms": 979.3083569999794
+ },
+ {
+  "id": "t067",
+  "lang": "en",
+  "text": "Track order 2215 please",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "ms": 1013.6377000000039
+ },
+ {
+  "id": "t068",
+  "lang": "en",
+  "text": "What is the status of order O377?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "ms": 1231.8196019999732
+ },
+ {
+  "id": "t069",
+  "lang": "en",
+  "text": "Has my delivery arrived yet? Order number 918",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "ms": 1080.4716910000138
+ },
+ {
+  "id": "t070",
+  "lang": "en",
+  "text": "How far is my rice delivery?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1168.3572679999656
+ },
+ {
+  "id": "t071",
+  "lang": "en",
+  "text": "When will order O5120 reach me?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "ms": 1426.6927429999896
+ },
+ {
+  "id": "t072",
+  "lang": "en",
+  "text": "Can you check where my tomatoes are?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1470.1781379999943
+ },
+ {
+  "id": "t073",
+  "lang": "en",
+  "text": "Status update for O66 please",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "ms": 996.8769310000312
+ },
+ {
+  "id": "t074",
+  "lang": "pcm",
+  "text": "My order O1043 don reach?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "ms": 1073.8048899999626
+ },
+ {
+  "id": "t075",
+  "lang": "pcm",
+  "text": "Abeg where my order 2215 dey?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "ms": 1170.5215139999723
+ },
+ {
+  "id": "t076",
+  "lang": "pcm",
+  "text": "How far with my order O377?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "ms": 1713.9514209999902
+ },
+ {
+  "id": "t077",
+  "lang": "pcm",
+  "text": "The rice wey I order never reach o",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1749.390472000016
+ },
+ {
+  "id": "t078",
+  "lang": "pcm",
+  "text": "Wetin happen to order 918, e never land",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "ms": 1103.9495699999975
+ },
+ {
+  "id": "t079",
+  "lang": "pcm",
+  "text": "Abeg check my order, e don tey",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1041.8105640000022
+ },
+ {
+  "id": "t080",
+  "lang": "pcm",
+  "text": "When order O5120 go reach me?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "ms": 1008.4316119999812
+ },
+ {
+  "id": "t081",
+  "lang": "pcm",
+  "text": "Driver for order O66 don comot?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "ms": 1298.3727449999947
+ },
+ {
+  "id": "t082",
+  "lang": "mix",
+  "text": "tracking O4410 pls",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O4410"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O4410"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O4410"
+  },
+  "ms": 1142.7380890000336
+ },
+ {
+  "id": "t083",
+  "lang": "mix",
+  "text": "order 3302 status?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O3302"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O3302"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O3302"
+  },
+  "ms": 1114.059625999971
+ },
+ {
+  "id": "t084",
+  "lang": "mix",
+  "text": "abeg where my delivery dey, O812",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "ms": 1887.3038389999692
+ },
+ {
+  "id": "t085",
+  "lang": "mix",
+  "text": "Any update on my order? its been 3 hours",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1713.7940669999807
+ },
+ {
+  "id": "t086",
+  "lang": "en",
+  "text": "Is order O7781 on its way?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "ms": 1204.514171000028
+ },
+ {
+  "id": "t087",
+  "lang": "pcm",
+  "text": "Make una tell me where order 7781 dey",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "ms": 1345.9375980000345
+ },
+ {
+  "id": "t088",
+  "lang": "en",
+  "text": "I placed order 1200 this morning, where is it now?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1200"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1200"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1200"
+  },
+  "ms": 1699.4243379999716
+ },
+ {
+  "id": "t089",
+  "lang": "pcm",
+  "text": "I don wait tire for order O1200",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1200"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1200"
+  },
+  "frontier": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1200"
+  },
+  "ms": 1453.6961059999953
+ },
+ {
+  "id": "t090",
+  "lang": "en",
+  "text": "Please cancel order O1043",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "ms": 1799.3753279999964
+ },
+ {
+  "id": "t091",
+  "lang": "en",
+  "text": "Cancel my order 2215",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "ms": 1177.716643999986
+ },
+ {
+  "id": "t092",
+  "lang": "en",
+  "text": "I no longer need order O377, cancel it",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "ms": 1397.1790190000206
+ },
+ {
+  "id": "t093",
+  "lang": "en",
+  "text": "Stop order 918, I don't want it anymore",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "ms": 1126.0152490000337
+ },
+ {
+  "id": "t094",
+  "lang": "en",
+  "text": "I want to cancel my last order",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 899.6565350000196
+ },
+ {
+  "id": "t095",
+  "lang": "en",
+  "text": "Kindly cancel O5120",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "ms": 1499.0505449999887
+ },
+ {
+  "id": "t096",
+  "lang": "pcm",
+  "text": "Abeg cancel order O1043",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "ms": 1412.1514450000063
+ },
+ {
+  "id": "t097",
+  "lang": "pcm",
+  "text": "I no want the order 2215 again, cancel am",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "ms": 1217.3325399999726
+ },
+ {
+  "id": "t098",
+  "lang": "pcm",
+  "text": "Make una cancel my order O377",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "ms": 1228.163391999999
+ },
+ {
+  "id": "t099",
+  "lang": "pcm",
+  "text": "Abeg no send order 918 again",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "ms": 1394.8285459999852
+ },
+ {
+  "id": "t100",
+  "lang": "pcm",
+  "text": "I don change my mind, cancel the order",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1347.0329000000447
+ },
+ {
+  "id": "t101",
+  "lang": "pcm",
+  "text": "Comot order O5120 abeg, I no need am",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "ms": 1311.786944000005
+ },
+ {
+  "id": "t102",
+  "lang": "mix",
+  "text": "pls cancel O66",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "ms": 1664.6902269999941
+ },
+ {
+  "id": "t103",
+  "lang": "mix",
+  "text": "cancel order 4410 asap",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O4410"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O4410"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O4410"
+  },
+  "ms": 975.7167759999561
+ },
+ {
+  "id": "t104",
+  "lang": "mix",
+  "text": "abeg cancel 3302, I don buy am for market",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O3302"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O3302"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O3302"
+  },
+  "ms": 1210.4691079999839
+ },
+ {
+  "id": "t105",
+  "lang": "en",
+  "text": "I made a mistake, please cancel order 812",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "ms": 1277.7845580000076
+ },
+ {
+  "id": "t106",
+  "lang": "pcm",
+  "text": "Na mistake, abeg cancel order O812",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "ms": 1430.2300790000118
+ },
+ {
+  "id": "t107",
+  "lang": "en",
+  "text": "Remove order O7781 from my list",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "frontier": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "ms": 1145.5332459999568
+ },
+ {
+  "id": "t108",
+  "lang": "en",
+  "text": "Do you have rice in stock at Mile 12?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "ms": 1077.7358779999986
+ },
+ {
+  "id": "t109",
+  "lang": "en",
+  "text": "Is vegetable oil available in Oshodi?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R02",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R02",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R02",
+   "order_id": null
+  },
+  "ms": 1564.4061819999706
+ },
+ {
+  "id": "t110",
+  "lang": "en",
+  "text": "Any noodles available near Ikoyi?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "ms": 2400.0708440000267
+ },
+ {
+  "id": "t111",
+  "lang": "en",
+  "text": "Do you still have tomatoes for Yaba delivery?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "ms": 1087.2552469999732
+ },
+ {
+  "id": "t112",
+  "lang": "en",
+  "text": "Is pure water in stock?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1569.03046299999
+ },
+ {
+  "id": "t113",
+  "lang": "en",
+  "text": "How many bags of rice do you have for Agege?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R08",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R08",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R08",
+   "order_id": null
+  },
+  "ms": 1230.6625059999874
+ },
+ {
+  "id": "t114",
+  "lang": "en",
+  "text": "Check detergent availability in Ikorodu",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  },
+  "ms": 1430.6456709999793
+ },
+ {
+  "id": "t115",
+  "lang": "en",
+  "text": "Are there cartons of noodles left at Ketu?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "ms": 1663.5597449999864
+ },
+ {
+  "id": "t116",
+  "lang": "en",
+  "text": "Can you confirm if oil is available for Lekki?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "ms": 2209.614182999985
+ },
+ {
+  "id": "t117",
+  "lang": "en",
+  "text": "Do you have tomatoes today?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1420.1019079999924
+ },
+ {
+  "id": "t118",
+  "lang": "pcm",
+  "text": "Una get rice for Mile 12?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "ms": 1736.4956909999592
+ },
+ {
+  "id": "t119",
+  "lang": "pcm",
+  "text": "Oil dey for Oshodi?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R02",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R02",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R02",
+   "order_id": null
+  },
+  "ms": 1494.4309469999553
+ },
+ {
+  "id": "t120",
+  "lang": "pcm",
+  "text": "Una still get indomie for Ikoyi side?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "ms": 1059.921476999989
+ },
+ {
+  "id": "t121",
+  "lang": "pcm",
+  "text": "Tomato dey for Yaba today?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "ms": 1195.6966410000405
+ },
+ {
+  "id": "t122",
+  "lang": "pcm",
+  "text": "Pure water dey?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1081.8767410000305
+ },
+ {
+  "id": "t123",
+  "lang": "pcm",
+  "text": "How many bag rice una get for Agege?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R08",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R08",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R08",
+   "order_id": null
+  },
+  "ms": 1374.7951629999875
+ },
+ {
+  "id": "t124",
+  "lang": "pcm",
+  "text": "Detergent dey for Ikorodu?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  },
+  "ms": 1816.898641000023
+ },
+ {
+  "id": "t125",
+  "lang": "pcm",
+  "text": "Indomie remain for Ketu?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "ms": 2356.717919999994
+ },
+ {
+  "id": "t126",
+  "lang": "pcm",
+  "text": "Abeg check if oil dey for Lekki",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "ms": 1892.096510999977
+ },
+ {
+  "id": "t127",
+  "lang": "pcm",
+  "text": "Una get tomato today?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "ms": 1367.4627729999997
+ },
+ {
+  "id": "t128",
+  "lang": "mix",
+  "text": "rice available @ Festac?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R13",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R13",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R13",
+   "order_id": null
+  },
+  "ms": 1539.0650500000902
+ },
+ {
+  "id": "t129",
+  "lang": "mix",
+  "text": "stock check: pure water Ogba",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R19",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R19",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R19",
+   "order_id": null
+  },
+  "ms": 1087.0720419999316
+ },
+ {
+  "id": "t130",
+  "lang": "mix",
+  "text": "una get detergent for Ajah?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R16",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R16",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R16",
+   "order_id": null
+  },
+  "ms": 932.5261390000605
+ },
+ {
+  "id": "t131",
+  "lang": "mix",
+  "text": "oil in stock VI?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R18",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R18",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R18",
+   "order_id": null
+  },
+  "ms": 1260.0748930000236
+ },
+ {
+  "id": "t132",
+  "lang": "en",
+  "text": "Is there any rice left in Ojota?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R20",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R20",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R20",
+   "order_id": null
+  },
+  "ms": 1580.7728600000246
+ },
+ {
+  "id": "t133",
+  "lang": "pcm",
+  "text": "Rice don finish for Egbeda?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R15",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R15",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R15",
+   "order_id": null
+  },
+  "ms": 1213.7723449999385
+ },
+ {
+  "id": "t134",
+  "lang": "en",
+  "text": "What products do you have available at Alaba?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R05",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R05",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R05",
+   "order_id": null
+  },
+  "ms": 1053.6586780000334
+ },
+ {
+  "id": "t135",
+  "lang": "pcm",
+  "text": "Wetin una get for Ikotun?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R14",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R14",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R14",
+   "order_id": null
+  },
+  "ms": 1400.2162740000585
+ },
+ {
+  "id": "t136",
+  "lang": "en",
+  "text": "Do you have any tomatoes for Lagos Island?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R03",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R03",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R03",
+   "order_id": null
+  },
+  "ms": 1216.2427719999869
+ },
+ {
+  "id": "t137",
+  "lang": "pcm",
+  "text": "Water bag dey for Mushin?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R11",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R11",
+   "order_id": null
+  },
+  "frontier": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R11",
+   "order_id": null
+  },
+  "ms": 921.6354849999107
+ }
+]

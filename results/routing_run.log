@@ -1,0 +1,10 @@
+n6 ortools  {'minutes_per_stop': 40.391, 'km_per_stop': 24.049, 'share_served': 1.0, 'solve_p50_ms': 2.393, 'solve_p95_ms': 3.547}
+n6 greedy   {'minutes_per_stop': 47.642, 'km_per_stop': 30.779, 'share_served': 1.0, 'solve_p50_ms': 0.032, 'solve_p95_ms': 0.049}
+n6 direct   {'minutes_per_stop': 64.903, 'km_per_stop': 41.467, 'share_served': 0.833, 'solve_p50_ms': 0.005, 'solve_p95_ms': 0.007}
+n10 ortools  {'minutes_per_stop': 35.713, 'km_per_stop': 19.676, 'share_served': 0.995, 'solve_p50_ms': 4.503, 'solve_p95_ms': 6.158}
+n10 greedy   {'minutes_per_stop': 43.947, 'km_per_stop': 26.643, 'share_served': 0.995, 'solve_p50_ms': 0.07, 'solve_p95_ms': 0.1}
+n10 direct   {'minutes_per_stop': 66.0, 'km_per_stop': 42.346, 'share_served': 0.5, 'solve_p50_ms': 0.008, 'solve_p95_ms': 0.009}
+n14 ortools  {'minutes_per_stop': 32.079, 'km_per_stop': 16.612, 'share_served': 0.993, 'solve_p50_ms': 5.497, 'solve_p95_ms': 7.279}
+n14 greedy   {'minutes_per_stop': 39.281, 'km_per_stop': 22.674, 'share_served': 0.989, 'solve_p50_ms': 0.08, 'solve_p95_ms': 0.104}
+n14 direct   {'minutes_per_stop': 66.031, 'km_per_stop': 42.335, 'share_served': 0.357, 'solve_p50_ms': 0.007, 'solve_p95_ms': 0.008}
+_meta {'router_calls': 300, 'router_cap_reached': 0}

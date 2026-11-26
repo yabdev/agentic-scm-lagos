@@ -1,0 +1,1 @@
+{"name": "LagosChain Market", "short_name": "LagosChain", "start_url": "/app", "display": "standalone", "background_color": "#f6f5f1", "theme_color": "#0f766e", "icons": [{"src": "/static/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

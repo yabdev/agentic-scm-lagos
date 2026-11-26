@@ -1,0 +1,308 @@
+{
+ "retrieved": "2026-10-22 (H4-H6 and upstream sites added; H1-H3 and R01-R20 retrieved 2026-10-08)",
+ "source": "OpenStreetMap Nominatim search API (Data © OpenStreetMap contributors, ODbL 1.0)",
+ "nodes": [
+  {
+   "id": "H1",
+   "kind": "hub",
+   "name": "Apapa Hub",
+   "query": "Apapa, Lagos, Nigeria",
+   "lat": 6.44519,
+   "lon": 3.36837,
+   "osm": "relation/3718187",
+   "display": "Apapa, Lagos, Nigeria"
+  },
+  {
+   "id": "H2",
+   "kind": "hub",
+   "name": "Ikeja Hub",
+   "query": "Ikeja, Lagos, Nigeria",
+   "lat": 6.60163,
+   "lon": 3.3516,
+   "osm": "relation/3718193",
+   "display": "Ikeja, Lagos, Nigeria"
+  },
+  {
+   "id": "H3",
+   "kind": "hub",
+   "name": "Isolo Hub",
+   "query": "Isolo, Lagos, Nigeria",
+   "lat": 6.52851,
+   "lon": 3.31878,
+   "osm": "node/13615594755",
+   "display": "Isolo, Oshodi/Isolo, Lagos, 100263, Nigeria"
+  },
+  {
+   "id": "H4",
+   "kind": "hub",
+   "name": "Ojodu Berger Hub",
+   "query": "Ojodu, Lagos, Nigeria",
+   "lat": 6.6415639,
+   "lon": 3.3685088,
+   "osm": "node/14161645999",
+   "display": "Ojodu Berger, Ikeja, Lagos, 100248, Nigeria"
+  },
+  {
+   "id": "H5",
+   "kind": "hub",
+   "name": "Lekki (Agungi) Hub",
+   "query": "Agungi, Lagos, Nigeria",
+   "lat": 6.4470015,
+   "lon": 3.5181123,
+   "osm": "node/14169008682",
+   "display": "Agungi, Lekki Peninsula II, Eti Osa, Lagos, 101244, Nigeria"
+  },
+  {
+   "id": "H6",
+   "kind": "hub",
+   "name": "Mile 2 Hub",
+   "query": "Amuwo Odofin, Lagos, Nigeria",
+   "lat": 6.4781545,
+   "lon": 3.3115508,
+   "osm": "node/14136596430",
+   "display": "Amuwo Odofin, Mile 2, Amuwo Odofin, Lagos, 102102, Nigeria"
+  },
+  {
+   "id": "R01",
+   "kind": "retailer",
+   "name": "Mile 12 Market",
+   "query": "Mile 12 Market, Lagos",
+   "lat": 6.60896,
+   "lon": 3.39383,
+   "osm": "way/707733146",
+   "display": "Mile 12 Market, Ikorodu Road, Orisigun, Mile 12, Kosofe, Lagos, 100247, Nigeria"
+  },
+  {
+   "id": "R02",
+   "kind": "retailer",
+   "name": "Oshodi Market",
+   "query": "Oshodi, Lagos, Nigeria",
+   "lat": 6.55703,
+   "lon": 3.34944,
+   "osm": "node/13136676804",
+   "display": "Oshodi, Oshodi/Isolo, Lagos, 100271, Nigeria"
+  },
+  {
+   "id": "R03",
+   "kind": "retailer",
+   "name": "Lagos Island (Balogun area)",
+   "query": "Balogun, Lagos Island",
+   "lat": 6.46211,
+   "lon": 3.3868,
+   "osm": "way/530737589",
+   "display": "Balogun Street, Lagos, Lagos Island, Lagos, 100242, Nigeria"
+  },
+  {
+   "id": "R04",
+   "kind": "retailer",
+   "name": "Ikoyi",
+   "query": "Ikoyi, Lagos, Nigeria",
+   "lat": 6.45234,
+   "lon": 3.42805,
+   "osm": "node/5908615078",
+   "display": "Ikoyi, Eti Osa, Lagos, 332222, Nigeria"
+  },
+  {
+   "id": "R05",
+   "kind": "retailer",
+   "name": "Alaba International Market",
+   "query": "Alaba International Market, Lagos",
+   "lat": 6.46052,
+   "lon": 3.1906,
+   "osm": "way/671863064",
+   "display": "Alaba International Market, Ojo, Lagos, Nigeria"
+  },
+  {
+   "id": "R06",
+   "kind": "retailer",
+   "name": "Yaba (Tejuosho area)",
+   "query": "Yaba, Lagos, Nigeria",
+   "lat": 6.50682,
+   "lon": 3.37549,
+   "osm": "node/14136598607",
+   "display": "Yaba, Lagos Mainland, Lagos, 102215, Nigeria"
+  },
+  {
+   "id": "R07",
+   "kind": "retailer",
+   "name": "Computer Village",
+   "query": "Computer Village, Ikeja, Lagos",
+   "lat": 6.59425,
+   "lon": 3.34022,
+   "osm": "way/788708216",
+   "display": "Computer Village, Ikeja G.R.A, Alausa, Ikeja, Lagos, Nigeria"
+  },
+  {
+   "id": "R08",
+   "kind": "retailer",
+   "name": "Agege",
+   "query": "Agege, Lagos, Nigeria",
+   "lat": 6.62525,
+   "lon": 3.31121,
+   "osm": "relation/3718183",
+   "display": "Agege, Lagos, Nigeria"
+  },
+  {
+   "id": "R09",
+   "kind": "retailer",
+   "name": "Ikorodu",
+   "query": "Ikorodu, Lagos, Nigeria",
+   "lat": 6.61912,
+   "lon": 3.50413,
+   "osm": "relation/3718194",
+   "display": "Ìkòròdú, Lagos, Nigeria"
+  },
+  {
+   "id": "R10",
+   "kind": "retailer",
+   "name": "Ketu",
+   "query": "Ketu, Lagos, Nigeria",
+   "lat": 6.5928,
+   "lon": 3.39175,
+   "osm": "node/14161693337",
+   "display": "Ketu, Kosofe, Lagos, 100247, Nigeria"
+  },
+  {
+   "id": "R11",
+   "kind": "retailer",
+   "name": "Mushin",
+   "query": "Mushin, Lagos, Nigeria",
+   "lat": 6.52477,
+   "lon": 3.35163,
+   "osm": "relation/3718196",
+   "display": "Mushin, Lagos, 102215, Nigeria"
+  },
+  {
+   "id": "R12",
+   "kind": "retailer",
+   "name": "Ojuelegba",
+   "query": "Ojuelegba, Lagos, Nigeria",
+   "lat": 6.51077,
+   "lon": 3.3623,
+   "osm": "node/14136598608",
+   "display": "Ojuelegba, Mushin, Lagos, 102215, Nigeria"
+  },
+  {
+   "id": "R13",
+   "kind": "retailer",
+   "name": "Festac Town",
+   "query": "Festac Town, Lagos, Nigeria",
+   "lat": 6.46827,
+   "lon": 3.28394,
+   "osm": "node/6295450969",
+   "display": "Festac, Amuwo Odofin, Lagos, 102102, Nigeria"
+  },
+  {
+   "id": "R14",
+   "kind": "retailer",
+   "name": "Ikotun",
+   "query": "Ikotun, Lagos, Nigeria",
+   "lat": 6.5523,
+   "lon": 3.26827,
+   "osm": "node/14161650365",
+   "display": "Ikotun, Alimosho, Lagos, 102214, Nigeria"
+  },
+  {
+   "id": "R15",
+   "kind": "retailer",
+   "name": "Egbeda",
+   "query": "Egbeda, Lagos, Nigeria",
+   "lat": 6.59121,
+   "lon": 3.28896,
+   "osm": "node/14161651106",
+   "display": "Egbeda, Alimosho, Lagos, 102213, Nigeria"
+  },
+  {
+   "id": "R16",
+   "kind": "retailer",
+   "name": "Ajah",
+   "query": "Ajah, Lagos, Nigeria",
+   "lat": 6.46947,
+   "lon": 3.56239,
+   "osm": "node/501483975",
+   "display": "Ajah, Eti Osa, Lagos, 101245, Nigeria"
+  },
+  {
+   "id": "R17",
+   "kind": "retailer",
+   "name": "Lekki Phase 1",
+   "query": "Lekki Phase 1, Lagos, Nigeria",
+   "lat": 6.4476,
+   "lon": 3.45908,
+   "osm": "node/13749481262",
+   "display": "alluvia marine/afisco (lekki phase 1), Wole Olateju Crescent, Maroko, Lekki Phase I, Eti O"
+  },
+  {
+   "id": "R18",
+   "kind": "retailer",
+   "name": "Victoria Island",
+   "query": "Victoria Island, Lagos, Nigeria",
+   "lat": 6.43003,
+   "lon": 3.42599,
+   "osm": "node/501471396",
+   "display": "Victoria Island, Eti Osa, Lagos, 500001, Nigeria"
+  },
+  {
+   "id": "R19",
+   "kind": "retailer",
+   "name": "Ogba",
+   "query": "Ogba, Lagos, Nigeria",
+   "lat": 6.63261,
+   "lon": 3.34078,
+   "osm": "node/501422907",
+   "display": "Ogba, Ifako/Ijaye, Lagos, 100216, Nigeria"
+  },
+  {
+   "id": "R20",
+   "kind": "retailer",
+   "name": "Ojota",
+   "query": "Ojota, Lagos, Nigeria",
+   "lat": 6.58707,
+   "lon": 3.37915,
+   "osm": "node/14161693334",
+   "display": "Ojota, Ketu, Kosofe, Lagos, 100212, Nigeria"
+  }
+ ],
+ "upstream": [
+  {
+   "id": "U1",
+   "kind": "importer",
+   "name": "Apapa Port",
+   "query": "Apapa Port, Lagos",
+   "lat": 6.4496097,
+   "lon": 3.3708172,
+   "osm": "way/292127150",
+   "display": "Port of Apapa, Ijora, Apapa, Lagos, Nigeria"
+  },
+  {
+   "id": "U2",
+   "kind": "importer",
+   "name": "Tin Can Island Port",
+   "query": "Tin Can Island Port, Lagos",
+   "lat": 6.4334918,
+   "lon": 3.335099,
+   "osm": "node/6275791838",
+   "display": "Tin Can Island, Tincan Island Port Road, Apapa, Lagos"
+  },
+  {
+   "id": "U3",
+   "kind": "manufacturer",
+   "name": "Agbara Industrial Estate",
+   "query": "Agbara, Ogun, Nigeria",
+   "lat": 6.5046932,
+   "lon": 3.1004891,
+   "osm": "node/501513868",
+   "display": "Agbara, Ado Odo/Ota, Ogun, Nigeria"
+  },
+  {
+   "id": "U4",
+   "kind": "aggregator",
+   "name": "Mile 12 Market (produce)",
+   "query": "Mile 12 Market, Lagos",
+   "lat": 6.60896,
+   "lon": 3.39383,
+   "osm": "way/707733146",
+   "display": "Mile 12 Market, Ikorodu Road, Kosofe, Lagos"
+  }
+ ]
+}

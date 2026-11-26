@@ -1,0 +1,4523 @@
+[
+ {
+  "id": "n001",
+  "lang": "en",
+  "text": "Pleasee deliver two bag of rice to Mile 12",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n002",
+  "lang": "en",
+  "text": "I need 3 cartonns of noodlles at Oshodi",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": "R02",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R02",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n003",
+  "lang": "en",
+  "text": "Send one 5 litre vegetable oil to Ikyi pleasee",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n004",
+  "lang": "en",
+  "text": "Can I odrer a basket of tomatoes for delivery to Ybaa?",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": "R06",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n005",
+  "lang": "en",
+  "text": "Ordr 2 bags of pure waterr to Computer Village",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R07",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": "R07",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R07",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R07",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n006",
+  "lang": "en",
+  "text": "I would like threee packs of detergent delivered in Aggege",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n007",
+  "lang": "en",
+  "text": "Delvier one bag of rice to my shopp in Ikorodu",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n008",
+  "lang": "en",
+  "text": "Two keegs of vegetable oil to Ketu, thankss",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n009",
+  "lang": "en",
+  "text": "Kindly bring 1 cartno of noodles to Mushin mraket",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R11",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R11",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R11",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R11",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n010",
+  "lang": "en",
+  "text": "Get me two baskets of tomatoo at Ojeulegba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R12",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R12",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n011",
+  "lang": "en",
+  "text": "I want to buy 3 bags of sachet watre, Festac Townn",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R13",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": "R13",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R13",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R13",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n012",
+  "lang": "en",
+  "text": "Please send washing powder, 2 paacks, to Iktun",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R14",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R14",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R14",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n013",
+  "lang": "en",
+  "text": "Needd a 50kg bag of rice in Eggbeda today",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R15",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 50,
+   "zone": "R15",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R15",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n014",
+  "lang": "en",
+  "text": "Deliver 3 botles of cooking oil to Aajh",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R16",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R16",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R16",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n015",
+  "lang": "en",
+  "text": "One carton of Indomie to Lekki Phasse 1 pleasse",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n016",
+  "lang": "en",
+  "text": "I'd like two baskets of freshh tomatoes deliverd to Victoria Island",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n017",
+  "lang": "en",
+  "text": "Could you delliver 1 bag of wter to Ogba?",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R19",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": "R19",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R19",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R19",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n018",
+  "lang": "en",
+  "text": "3 packs of detegrent to Ojotaa",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R20",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R20",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R20",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n019",
+  "lang": "en",
+  "text": "Place an order for two rice basg, Lagos Islannd",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R03",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R03",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R03",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n020",
+  "lang": "en",
+  "text": "I ned oil, one gallon, at Alaab",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R05",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n021",
+  "lang": "en",
+  "text": "Buy three cartns of noodlles for me",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n022",
+  "lang": "en",
+  "text": "I wat to ordre tomatoes",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n023",
+  "lang": "en",
+  "text": "Sned rce to Ketu",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R10",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n024",
+  "lang": "en",
+  "text": "Pleasee I need two bags of puure water urgently at VI",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R18",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n025",
+  "lang": "en",
+  "text": "Deliver a paack of detergent to Surulere, Ojjuelegba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n026",
+  "lang": "en",
+  "text": "Order one bag of rice and deiver to Alaba markket",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n027",
+  "lang": "en",
+  "text": "Three baskets of tomatoes to Mlie 12 marrket",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 3,
+   "zone": "R01",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 12,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 3,
+   "zone": "R01",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n028",
+  "lang": "en",
+  "text": "Two cartons of noodless, delvery to Egbeda",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 2,
+   "zone": "R15",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": "R15",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R15",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 2,
+   "zone": "R15",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n029",
+  "lang": "en",
+  "text": "I'll take 1 vegetaable oil for Ikeja Commputer Village",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R07",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R07",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n030",
+  "lang": "en",
+  "text": "Need 2 sachet water baags in Aajh",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R16",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R16",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R16",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n031",
+  "lang": "pcm",
+  "text": "Abg bring two bag of rice come Mlie 12",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 12,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n032",
+  "lang": "pcm",
+  "text": "I wan buy 3 cartno of indomie, maake una deliver am Oshodi",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n033",
+  "lang": "pcm",
+  "text": "Make una sedn one oil coe Ikoyi",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n034",
+  "lang": "pcm",
+  "text": "Abeg I nee basket of tomato for Yaaba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": "R06",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": "R06",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n035",
+  "lang": "pcm",
+  "text": "Carry two bag pure water coem Compuer Village",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R07",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R07",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R07",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n036",
+  "lang": "pcm",
+  "text": "I wan tree pack of detergent for Agge abeg",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n037",
+  "lang": "pcm",
+  "text": "Brnig one bag rice come my shop for Ikoroodu",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R09",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n038",
+  "lang": "pcm",
+  "text": "Abe send two oil come Ketu sharp shaarp",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 2,
+   "zone": "R10",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n039",
+  "lang": "pcm",
+  "text": "Make una brnig one carton indomie for Musshin",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R11",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R11",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R11",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n040",
+  "lang": "pcm",
+  "text": "I wan two basket tomatoo for Ojeulegba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R12",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R12",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n041",
+  "lang": "pcm",
+  "text": "Abeg delvier thre bag of water for Festac",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R13",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R13",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R13",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R13",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n042",
+  "lang": "pcm",
+  "text": "I need two pack of washing powedr for Iktoun",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R14",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R14",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R14",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n043",
+  "lang": "pcm",
+  "text": "Send one bag of rice come Egbedaa abg",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R15",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R15",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R15",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n044",
+  "lang": "pcm",
+  "text": "Mke una carry thee oil come Ajah",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R16",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R16",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R16",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R16",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n045",
+  "lang": "pcm",
+  "text": "Abeg one carton indomiie for Lekik",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n046",
+  "lang": "pcm",
+  "text": "I wan makke una brig two basket of tomato come VI",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n047",
+  "lang": "pcm",
+  "text": "Bring one bag puree water come Oggba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R19",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R19",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R19",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n048",
+  "lang": "pcm",
+  "text": "Three packk detergent for Ojota abegg",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R20",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R20",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R20",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 3,
+   "zone": "R20",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n049",
+  "lang": "pcm",
+  "text": "Abeg make una send two bag rice go Lags Isand",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R03",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R03",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R03",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n050",
+  "lang": "pcm",
+  "text": "I wan buy oil, jsut one, for Allaba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R05",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n051",
+  "lang": "pcm",
+  "text": "Abe I wan ordre three carton of noodles",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n052",
+  "lang": "pcm",
+  "text": "I wan buy tomto",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n053",
+  "lang": "pcm",
+  "text": "Make una send rce come Keut",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R10",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R10",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n054",
+  "lang": "pcm",
+  "text": "Na two bag pre water I need for Vctoria Island, abeg quick",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R18",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 2,
+   "zone": "R18",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n055",
+  "lang": "pcm",
+  "text": "Abegg bring one paack of omo for Ojuelegba",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n056",
+  "lang": "mix",
+  "text": "pls 2 bagss ricce @ mile12",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 2,
+   "zone": "R01",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n057",
+  "lang": "mix",
+  "text": "Nee 3 ctns indomie oshodi aspa",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": "R02",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n058",
+  "lang": "mix",
+  "text": "abeeg 1 oil to ikkoyi",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 1,
+   "zone": "R04",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n059",
+  "lang": "mix",
+  "text": "tomatoes x2 baset - festca",
+  "gold": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": "R13",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R13",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": 2,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n060",
+  "lang": "mix",
+  "text": "Order: pure water 3 bagss, delivery Obga",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R19",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R20",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 3,
+   "zone": "R19",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n061",
+  "lang": "mix",
+  "text": "I wan order 2 detergent, dleiver to Ajha pls",
+  "gold": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R16",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R16",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "detergent_pack",
+   "qty": 2,
+   "zone": "R16",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n062",
+  "lang": "mix",
+  "text": "one riice bag Ikkotun",
+  "gold": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R14",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R20",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R14",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n063",
+  "lang": "mix",
+  "text": "Kindl spply two cartons noodles, Yaba branch",
+  "gold": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 2,
+   "zone": "R06",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 2,
+   "zone": "R06",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 2,
+   "zone": "R06",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 2,
+   "zone": "R06",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n064",
+  "lang": "mix",
+  "text": "Abeg I neeed 3 oil for my shop for Agege, deliverr today",
+  "gold": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": 3,
+   "zone": "R08",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n065",
+  "lang": "mix",
+  "text": "prue waterr 1 bag to Lekki pls",
+  "gold": {
+   "intent": "place_order",
+   "sku": "water_bag",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R17",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n066",
+  "lang": "en",
+  "text": "Wheree is my orde O1043?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  }
+ },
+ {
+  "id": "n067",
+  "lang": "en",
+  "text": "Traack order 2215 pllease",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  }
+ },
+ {
+  "id": "n068",
+  "lang": "en",
+  "text": "What is the sttus of ordr O377?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  }
+ },
+ {
+  "id": "n069",
+  "lang": "en",
+  "text": "Has my delivrey arrievd yet? Order number 918",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  }
+ },
+ {
+  "id": "n070",
+  "lang": "en",
+  "text": "How far is my rce deliverry?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O50"
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n071",
+  "lang": "en",
+  "text": "Whenn will ordeer O5120 reach me?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "slm-0.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  }
+ },
+ {
+  "id": "n072",
+  "lang": "en",
+  "text": "Can you check whhere my toomatoes are?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n073",
+  "lang": "en",
+  "text": "Satus updat for O66 please",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  }
+ },
+ {
+  "id": "n074",
+  "lang": "pcm",
+  "text": "My ordre O1043 don reaach?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  }
+ },
+ {
+  "id": "n075",
+  "lang": "pcm",
+  "text": "Abge wheree my order 2215 dey?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  }
+ },
+ {
+  "id": "n076",
+  "lang": "pcm",
+  "text": "How far withh my orer O377?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "slm-0.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  }
+ },
+ {
+  "id": "n077",
+  "lang": "pcm",
+  "text": "The rice wey I odrer never reac o",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n078",
+  "lang": "pcm",
+  "text": "Wetn hapepn to order 918, e never land",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 918,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  }
+ },
+ {
+  "id": "n079",
+  "lang": "pcm",
+  "text": "Abbeg check my orrder, e don tey",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n080",
+  "lang": "pcm",
+  "text": "When orderr O5120 go raech me?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  }
+ },
+ {
+  "id": "n081",
+  "lang": "pcm",
+  "text": "Driiver for order O66 don cmot?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  }
+ },
+ {
+  "id": "n082",
+  "lang": "mix",
+  "text": "traccking O4410 pls",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O4410"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O4410"
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O4410"
+  }
+ },
+ {
+  "id": "n083",
+  "lang": "mix",
+  "text": "orer 3302 sttatus?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O3302"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O3302"
+  }
+ },
+ {
+  "id": "n084",
+  "lang": "mix",
+  "text": "abeg wheer my deilvery dey, O812",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  }
+ },
+ {
+  "id": "n085",
+  "lang": "mix",
+  "text": "Any update on my orrder? its beenn 3 hours",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O640"
+  }
+ },
+ {
+  "id": "n086",
+  "lang": "en",
+  "text": "Is ordeer O7781 on its way?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "rules": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  }
+ },
+ {
+  "id": "n087",
+  "lang": "pcm",
+  "text": "Make una tel me whree order 7781 dey",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  }
+ },
+ {
+  "id": "n088",
+  "lang": "en",
+  "text": "I placed orrder 1200 this morning, whre is it now?",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1200"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1200,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1200"
+  }
+ },
+ {
+  "id": "n089",
+  "lang": "pcm",
+  "text": "I don wati tire for ordr O1200",
+  "gold": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1200"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "track_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1200"
+  }
+ },
+ {
+  "id": "n090",
+  "lang": "en",
+  "text": "Pleasee cancel orer O1043",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  }
+ },
+ {
+  "id": "n091",
+  "lang": "en",
+  "text": "Cancl my odrer 2215",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  }
+ },
+ {
+  "id": "n092",
+  "lang": "en",
+  "text": "I no longer need ordeer O377, cnacel it",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  }
+ },
+ {
+  "id": "n093",
+  "lang": "en",
+  "text": "Stop order 918, I don't waant it anymoe",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  }
+ },
+ {
+  "id": "n094",
+  "lang": "en",
+  "text": "I want to cancel my lasst ordr",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n095",
+  "lang": "en",
+  "text": "Kindyl canccel O5120",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  }
+ },
+ {
+  "id": "n096",
+  "lang": "pcm",
+  "text": "Abge cancel ordre O1043",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O1043"
+  }
+ },
+ {
+  "id": "n097",
+  "lang": "pcm",
+  "text": "I no want the oredr 2215 again, canel am",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O2215"
+  }
+ },
+ {
+  "id": "n098",
+  "lang": "pcm",
+  "text": "Maek una cancell my order O377",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O377"
+  }
+ },
+ {
+  "id": "n099",
+  "lang": "pcm",
+  "text": "Abegg no sennd order 918 again",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O918"
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": 1,
+   "zone": "R12",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n100",
+  "lang": "pcm",
+  "text": "I don change my midn, cancel the odrer",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O640"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O640"
+  }
+ },
+ {
+  "id": "n101",
+  "lang": "pcm",
+  "text": "Comot ordr O5120 abg, I no need am",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O5120"
+  }
+ },
+ {
+  "id": "n102",
+  "lang": "mix",
+  "text": "pls canncel O66",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O66"
+  }
+ },
+ {
+  "id": "n103",
+  "lang": "mix",
+  "text": "canccel orderr 4410 asap",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O4410"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O4410"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O4410"
+  }
+ },
+ {
+  "id": "n104",
+  "lang": "mix",
+  "text": "abeg caancel 3302, I don buy am for markket",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O3302"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O3302"
+  }
+ },
+ {
+  "id": "n105",
+  "lang": "en",
+  "text": "I made a mistake, pleasse caancel order 812",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  }
+ },
+ {
+  "id": "n106",
+  "lang": "pcm",
+  "text": "Na mistake, abeeg cancel ordr O812",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O812"
+  }
+ },
+ {
+  "id": "n107",
+  "lang": "en",
+  "text": "Remove order O7781 froom my lst",
+  "gold": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "rules": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "slm-0.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  },
+  "slm-1.5b": {
+   "intent": "cancel_order",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": "O7781"
+  }
+ },
+ {
+  "id": "n108",
+  "lang": "en",
+  "text": "Do you havee rice in stocck at Mile 12?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n109",
+  "lang": "en",
+  "text": "Is vegetable oil availablee in Ohodi?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R02",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R20",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n110",
+  "lang": "en",
+  "text": "Any noodles avaailable nera Ikoyi?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n111",
+  "lang": "en",
+  "text": "Do you stilll havve tomatoes for Yaba delivery?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n112",
+  "lang": "en",
+  "text": "Is pure watter in sttock?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n113",
+  "lang": "en",
+  "text": "How mnay bags of rice do you have for Aggee?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R08",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R08",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n114",
+  "lang": "en",
+  "text": "Check deteergent availbility in Ikorodu",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n115",
+  "lang": "en",
+  "text": "Are there cartons of noodles leftt at Ketuu?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n116",
+  "lang": "en",
+  "text": "Can you conifrm if oil is available for Lkki?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n117",
+  "lang": "en",
+  "text": "Do you havee tomatoes toady?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n118",
+  "lang": "pcm",
+  "text": "Una get ricee for Miel 12?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R01",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n119",
+  "lang": "pcm",
+  "text": "Oil dey for Oshoid?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R02",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R02",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n120",
+  "lang": "pcm",
+  "text": "Una sitll get indomie for Ikoy side?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R04",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n121",
+  "lang": "pcm",
+  "text": "Tomato dey for Yaa todya?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R06",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n122",
+  "lang": "pcm",
+  "text": "Prue watter dey?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n123",
+  "lang": "pcm",
+  "text": "How manny bag riice una get for Agege?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R08",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R08",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R08",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": 1,
+   "zone": "R08",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n124",
+  "lang": "pcm",
+  "text": "Detergnet dey for Ikorrodu?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R09",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n125",
+  "lang": "pcm",
+  "text": "Indome remain for Kettu?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R10",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n126",
+  "lang": "pcm",
+  "text": "Abeg chck if oil dey for Leekki",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R17",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n127",
+  "lang": "pcm",
+  "text": "Una get tomatoo toady?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  }
+ },
+ {
+  "id": "n128",
+  "lang": "mix",
+  "text": "ricce available @ Festc?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R13",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R13",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R13",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n129",
+  "lang": "mix",
+  "text": "stock check: purre water Ogbba",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R19",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R19",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R19",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n130",
+  "lang": "mix",
+  "text": "una get deteergent for Aah?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R16",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R16",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "detergent_pack",
+   "qty": null,
+   "zone": "R16",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n131",
+  "lang": "mix",
+  "text": "oil in sotck VI?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R18",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R18",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R12",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "veg_oil_5l",
+   "qty": null,
+   "zone": "R18",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n132",
+  "lang": "en",
+  "text": "Is thee any rice lfet in Ojota?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R20",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "place_order",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R20",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R20",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R20",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n133",
+  "lang": "pcm",
+  "text": "Rce don finnish for Egbeda?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R15",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": "R15",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R15",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "rice_50kg",
+   "qty": null,
+   "zone": "R15",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n134",
+  "lang": "en",
+  "text": "What productts do you have availablee at Alaba?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R05",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R05",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R05",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R05",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n135",
+  "lang": "pcm",
+  "text": "Wettin una get for Ikottun?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R14",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R14",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "noodles_carton",
+   "qty": null,
+   "zone": "R14",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n136",
+  "lang": "en",
+  "text": "Do you havee any tomaoes for Lagos Island?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R03",
+   "order_id": null
+  },
+  "rules": {
+   "intent": null,
+   "sku": null,
+   "qty": null,
+   "zone": "R03",
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R03",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "tomato_basket",
+   "qty": null,
+   "zone": "R03",
+   "order_id": null
+  }
+ },
+ {
+  "id": "n137",
+  "lang": "pcm",
+  "text": "Wate bag dey for Mushi?",
+  "gold": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R11",
+   "order_id": null
+  },
+  "rules": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": null,
+   "order_id": null
+  },
+  "slm-0.5b": {
+   "intent": "check_stock",
+   "sku": null,
+   "qty": null,
+   "zone": "R11",
+   "order_id": null
+  },
+  "slm-1.5b": {
+   "intent": "check_stock",
+   "sku": "water_bag",
+   "qty": null,
+   "zone": "R11",
+   "order_id": null
+  }
+ }
+]

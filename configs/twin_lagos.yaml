@@ -1,0 +1,170 @@
+# Parameter register for the Lagos supply-network twin.
+# Every value carries either a `source` (traceable record) or `assumption: true` with a reason.
+# Assumed values are varied in the sensitivity analysis (experiments/run_experiments.py --sensitivity).
+# Frozen for Stage 2 on 8 October 2026, before any experiment was run.
+
+meta:
+  name: lagos-marketplace-network-v2
+  frozen: "2026-10-22"
+  previous: configs/archive/twin_lagos_v1_2026-10-08.yaml   # v1: 3 hubs run by one operator
+
+network:
+  nodes_file: data/sources/lagos_nodes_v2.json
+  nodes_source: "OpenStreetMap Nominatim search API, retrieved 2026-10-08 and 2026-10-22 (Data (c) OpenStreetMap contributors, ODbL 1.0)"
+  travel_table_file: data/sources/lagos_osrm_table_v2.json
+  travel_table_source: "OSRM public demo server, driving profile on OpenStreetMap data, retrieved 2026-10-22 (free-flow durations)"
+  # Nodes on Lagos Island / Eti-Osa: trips between these and mainland nodes cross the Lagos Lagoon bridges.
+  island_nodes: [R03, R04, R16, R17, R18, H5]
+  island_nodes_source: "Nominatim display names (Lagos Island LGA, Eti-Osa LGA); H5 (Agungi, Lekki) is the only island hub"
+  # Multiplier applied to OSRM free-flow duration by hour of day (0-23).
+  congestion_by_hour: [1.2, 1.2, 1.2, 1.2, 1.3, 1.6, 2.2, 2.6, 2.6, 2.2, 1.9, 1.8,
+                       1.8, 1.8, 1.9, 2.1, 2.5, 2.8, 2.8, 2.4, 2.0, 1.7, 1.4, 1.3]
+  congestion_assumption: >-
+    Assumption. OSRM gives free-flow times (median 67 km/h across the 23x23 table), which is implausible for Lagos.
+    Peak multipliers of about 2.6-2.8 reflect the morning and evening peaks reported qualitatively for Lagos corridors
+    (Osoba, 2012). Varied by +/-30% in sensitivity analysis.
+  travel_noise_sigma: 0.15          # lognormal sigma on each leg; assumption
+  service_time_min: {small_truck: 20, van: 15, tricycle: 8, motorcycle: 5}   # assumption
+
+time:
+  history_days: 56                  # pre-simulation history used to train forecasters
+  warmup_days: 3
+  run_days: 21                      # simulated days including warm-up
+  open_hour: 8                      # walk-in trading hours (assumption)
+  close_hour: 20
+  dispatch_start_hour: 7
+  dispatch_end_hour: 20
+  stock_count_hour: 20.5            # end-of-day physical count reconciles the platform's stock view (assumption)
+
+products:
+  # base_daily = mean daily walk-in demand per retailer of weight 1.0 (units); assumption
+  - {sku: rice_50kg,      name: "Rice (50 kg bag)",            base_daily: 6,  volume: 4.0, perishable: false}
+  - {sku: veg_oil_5l,     name: "Vegetable oil (5 L)",          base_daily: 10, volume: 1.5, perishable: false}
+  - {sku: noodles_carton, name: "Noodles (carton)",             base_daily: 14, volume: 1.0, perishable: false}
+  - {sku: detergent_pack, name: "Detergent (pack)",             base_daily: 9,  volume: 0.8, perishable: false}
+  - {sku: water_bag,      name: "Sachet water (bag of 20)",     base_daily: 25, volume: 1.0, perishable: false}
+  - {sku: tomato_basket,  name: "Tomatoes (basket)",            base_daily: 5,  volume: 2.0, perishable: true}
+products_assumption: "Assumed staple categories traded in Lagos markets; volumes in load units for vehicle capacity."
+
+demand:
+  # Retailer weights: major commercial markets weighted higher. Atomode (2021) finds commercial land use is the
+  # largest generator (42%) and attractor (34%) of intra-urban freight trips in Lagos; exact weights are assumptions.
+  retailer_weight:
+    R01: 1.6   # Mile 12 Market (food market)
+    R02: 1.5   # Oshodi
+    R03: 1.5   # Lagos Island (Balogun area)
+    R05: 1.4   # Alaba International Market
+    R07: 1.3   # Computer Village
+    default: 1.0
+  weekday_factor: [1.00, 0.95, 1.00, 1.00, 1.10, 1.25, 0.60]   # Mon..Sun; assumption
+  dispersion: 4.0                     # gamma-Poisson shape (lower = noisier); assumption
+  consumer_orders_per_day: 150        # remote orders (app/USSD/WhatsApp) citywide; assumption
+  consumer_order_hours: [7, 19]
+  consumer_qty: [1, 3]
+  promise_hours: 4                    # delivery promise window for remote orders; assumption
+
+hubs:
+  initial_stock_days: 10              # hub stock at start, in days of expected network demand served by the hub
+  review_hour: 7                      # supplier lead times now come from the chosen importer (market.upstream)
+
+retailers:
+  initial_stock_days: 3
+  capacity_days: 7                    # shelf capacity in days of mean demand; assumption
+
+fleet:
+  # Vehicles based at each hub. Atomode (2021): small trucks carry about 47% of intra-urban freight trips in Lagos.
+  # Each company's first hub has a small truck; exact counts and capacities are assumptions. Vehicles are owned by
+  # fleet companies or by their drivers (market.fleet_owners) and are hired per trip.
+  per_hub:
+    H1: {small_truck: 1, van: 1, tricycle: 1, motorcycle: 2}
+    H2: {small_truck: 1, van: 1, tricycle: 1, motorcycle: 2}
+    H3: {small_truck: 1, van: 1, tricycle: 1, motorcycle: 2}
+    H4: {van: 1, tricycle: 1, motorcycle: 2}
+    H5: {van: 1, tricycle: 1, motorcycle: 2}
+    H6: {van: 1, tricycle: 1, motorcycle: 2}
+  capacity_units: {small_truck: 160, van: 70, tricycle: 20, motorcycle: 6}
+  # Fraction of the congestion delay experienced (motorcycles filter through traffic); assumption
+  congestion_sensitivity: {small_truck: 1.0, van: 1.0, tricycle: 0.8, motorcycle: 0.55}
+  cost_per_km_ngn: {small_truck: 650, van: 450, tricycle: 180, motorcycle: 110}   # assumption (fuel + wear index)
+  roles:
+    replenishment: [small_truck, van]
+    consumer: [motorcycle, tricycle]
+
+market:
+  # Company names are fictional; any resemblance to real firms is coincidental.
+  suppliers:
+    C1: {name: "Eko Staples Ltd", hubs: [H1, H4],
+         markup: {rice_50kg: 0.08, veg_oil_5l: 0.14, noodles_carton: 0.12, detergent_pack: 0.13, water_bag: 0.15, tomato_basket: 0.12}}
+    C2: {name: "Lagoon Foods Ltd", hubs: [H5, H3],
+         markup: {rice_50kg: 0.13, veg_oil_5l: 0.08, noodles_carton: 0.09, detergent_pack: 0.12, water_bag: 0.14, tomato_basket: 0.14}}
+    C3: {name: "Mainland Provisions Ltd", hubs: [H2, H6],
+         markup: {rice_50kg: 0.12, veg_oil_5l: 0.12, noodles_carton: 0.13, detergent_pack: 0.09, water_bag: 0.10, tomato_basket: 0.09}}
+  markup_assumption: "Distributor gross markups of 8-15% over the importer price; each company is the cheapest on at least one product. Assumption."
+  # Importer or manufacturer price per unit (naira), set about 13-15% below the Lagos retail prices reported in 2026.
+  base_price_ngn: {rice_50kg: 52000, veg_oil_5l: 9500, noodles_carton: 13600, detergent_pack: 3900, water_bag: 520, tomato_basket: 38000}
+  base_price_source: >-
+    Retail anchors: rice N55,000-65,000 per 50 kg bag (Nairametrics market survey, May 2026); local vegetable oil 5 L N11,000,
+    Indomie 120 g carton N15,800, round tomatoes big basket N45,000 (Nairametrics survey of Mushin, Daleko, Mile 12 and Oyingbo
+    markets, September 2026); sachet water N500-800 per bag (NAN, May 2026). Detergent price is an assumption.
+  upstream:
+    U1: {name: "Atlantic Grain Importers", kind: importer, site: "Apapa Port",
+         sells: {rice_50kg: 1.00, veg_oil_5l: 1.00}, lead_time_days: {mean: 3.0, sd: 1.2, min: 1.0}}
+    U2: {name: "Tin Can Commodities", kind: importer, site: "Tin Can Island Port",
+         sells: {rice_50kg: 1.04, veg_oil_5l: 1.04, noodles_carton: 1.00}, lead_time_days: {mean: 2.0, sd: 0.7, min: 1.0}}
+    U3: {name: "Agbara Consumer Goods", kind: manufacturer, site: "Agbara Industrial Estate",
+         sells: {noodles_carton: 1.05, detergent_pack: 1.00, water_bag: 1.00}, lead_time_days: {mean: 1.5, sd: 0.5, min: 1.0}}
+    U4: {name: "Mile 12 Produce Aggregators", kind: aggregator, site: "Mile 12 Market",
+         sells: {tomato_basket: 1.00}, lead_time_days: {mean: 1.0, sd: 0.3, min: 0.5}}
+  upstream_assumption: >-
+    Port importers are cheaper but slower and less predictable than the second importer and the manufacturer (port
+    congestion at Apapa); price factors and lead times are assumptions.
+  trade_discount: 0.08                # shops (retailers) buy at list price less this discount; assumption
+  # Supplier Agent: price = list x (1 + sensitivity x (1 - cover / planned cover)), within [floor, cap]; assumption.
+  # target_cover_days is used only before the first forecast-based plan exists.
+  dynamic_pricing: {sensitivity: 0.10, floor: 0.95, cap: 1.10, target_cover_days: 6.0}
+  # Posted delivery tariff per job or shop stop (naira): base + per_km x road distance from the hub, one way; assumption.
+  # Set so that a typical round trip covers the vehicle's running cost (fleet.cost_per_km_ngn) with a margin; a 10 km
+  # motorcycle delivery costs N4,500.
+  delivery_tariff:
+    motorcycle: {base: 2000, per_km: 250}
+    tricycle: {base: 3000, per_km: 350}
+    van: {base: 8000, per_km: 1200}
+    small_truck: {base: 15000, per_km: 1800}
+  carrier_rate_spread: [0.90, 1.10]   # each vehicle's own rate factor on the tariff (its bid); assumption
+  fleet_owners: {F1: "SwiftRide Logistics", F2: "Kobo Dispatch", IND: "Independent owner-driver"}
+  # Share of fees a fleet company's driver keeps (the driver buys fuel; the owner pays upkeep): riders on commission,
+  # van and truck drivers on trip pay; assumption.
+  driver_share: {motorcycle: 0.6, tricycle: 0.6, van: 0.3, small_truck: 0.3}
+  fuel_price_ngn_per_l: 966.61        # Lagos petrol pump price, February 2026 (NBS PMS Price Watch)
+  fuel_l_per_km: {motorcycle: 0.03, tricycle: 0.05, van: 0.12, small_truck: 0.20}   # assumption
+  feasibility_share: 0.6              # a cheaper offer counts only if its delivery estimate uses <= 60% of the time left
+
+costs:
+  holding_ngn_per_unit_day: 15        # assumption
+  lost_sale_ngn_per_unit: 400         # assumption
+  late_order_ngn: 500                 # assumption
+
+scenarios:
+  normal: {}
+  power:
+    # World Bank Enterprise Surveys (Nigeria 2014): 32.8 electrical outages in a typical month for firms
+    # (indicator IC.ELC.OUTG, via indexmundi); 82.5% of firms experienced outages in the 2025 survey (WDI IC.ELC.OUTG.ZS).
+    hub_outages_per_day: 1.08
+    duration_hours: {median: 2.5, sigma: 0.6}   # lognormal; assumption (no current duration figure verified)
+    active_hours: [6, 22]
+    affects: hubs                     # hub edge node (router, server) goes offline; UPS not modelled
+  connectivity:
+    node_outages_per_day: 1.5         # per hub and retailer edge node; assumption
+    duration_minutes: [15, 90]        # uniform; assumption
+    active_hours: [7, 21]
+  traffic:
+    # Scenario motivated by the 2024 Third Mainland Bridge closure and reported gridlock (news reports);
+    # the multiplier is an assumption.
+    days: [8, 14]
+    island_crossing_multiplier: 1.8
+    citywide_multiplier: 1.15
+  surge:
+    # Announced festive surge (calendar-known, like Sallah or end-of-year peaks); magnitude is an assumption.
+    days: [10, 12]
+    multiplier: 1.8
+    history_event_days: [20, 22]      # an earlier surge inside the training history, flagged in the calendar

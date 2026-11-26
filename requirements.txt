@@ -1,0 +1,19 @@
+# Core platform (tested with Python 3.13 on Linux; Python 3.10+ expected to work on Windows)
+numpy==2.5.3
+pandas==3.0.5
+pyyaml==6.0.3
+simpy==4.1.2
+ortools==9.15.6755
+lightgbm==4.7.0
+scikit-learn==1.9.1
+networkx==3.6.1
+fastapi==0.142.4
+uvicorn==0.53.0
+pyjwt==2.14.0
+python-multipart==0.0.32
+httpx
+matplotlib==3.11.2
+pytest
+anthropic==2.1.0
+# Small local language model: only to reproduce the v1 comparison (not used by the platform)
+# llama-cpp-python==0.3.36

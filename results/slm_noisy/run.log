@@ -1,0 +1,5 @@
+rules        intent=0.620 exact=0.285 slotF1=0.711 p50=0.1ms p95=0.3ms
+slm-0.5b     intent=0.650 exact=0.467 slotF1=0.782 p50=11813.1ms p95=14099.9ms
+hybrid-0.5b  intent=0.788 exact=0.416 slotF1=0.791 p50=0.2ms p95=13316.4ms
+slm-1.5b     intent=0.971 exact=0.891 slotF1=0.964 p50=16007.3ms p95=19526.3ms
+hybrid-1.5b  intent=0.927 exact=0.635 slotF1=0.894 p50=0.2ms p95=18751.9ms

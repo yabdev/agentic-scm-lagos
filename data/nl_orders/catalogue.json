@@ -1,0 +1,17 @@
+{
+  "intents": ["place_order", "track_order", "cancel_order", "check_stock"],
+  "products": {
+    "rice_50kg": "rice (50 kg bag)",
+    "veg_oil_5l": "vegetable oil (5 litre)",
+    "noodles_carton": "noodles (carton)",
+    "detergent_pack": "detergent / washing powder (pack)",
+    "water_bag": "sachet water / pure water (bag)",
+    "tomato_basket": "tomatoes (basket)"
+  },
+  "zones": {
+    "R01": "Mile 12", "R02": "Oshodi", "R03": "Lagos Island", "R04": "Ikoyi", "R05": "Alaba",
+    "R06": "Yaba", "R07": "Computer Village", "R08": "Agege", "R09": "Ikorodu", "R10": "Ketu",
+    "R11": "Mushin", "R12": "Ojuelegba", "R13": "Festac", "R14": "Ikotun", "R15": "Egbeda",
+    "R16": "Ajah", "R17": "Lekki", "R18": "Victoria Island", "R19": "Ogba", "R20": "Ojota"
+  }
+}

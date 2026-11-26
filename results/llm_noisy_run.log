@@ -1,0 +1,10 @@
+25/137
+50/137
+75/137
+100/137
+125/137
+rules            intent=0.620 exact=0.285 slotF1=0.711 p50=0ms p95=0ms
+frontier         intent=1.000 exact=0.993 slotF1=0.998 p50=1273ms p95=2310ms
+frontier-first   intent=1.000 exact=0.993 slotF1=0.998 p50=1273ms p95=2310ms
+hybrid-frontier  intent=0.942 exact=0.672 slotF1=0.909 p50=0ms p95=1767ms
+noisy exit 0

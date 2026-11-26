@@ -1,0 +1,166 @@
+{
+ "rules": {
+  "n": 137,
+  "intent_acc": 1.0,
+  "exact_match": 1.0,
+  "slot_precision": 1.0,
+  "slot_recall": 1.0,
+  "slot_f1": 1.0,
+  "by_lang": {
+   "en": {
+    "n": 61,
+    "intent_acc": 1.0,
+    "exact": 1.0
+   },
+   "mix": {
+    "n": 21,
+    "intent_acc": 1.0,
+    "exact": 1.0
+   },
+   "pcm": {
+    "n": 55,
+    "intent_acc": 1.0,
+    "exact": 1.0
+   }
+  },
+  "p50_ms": 0.08492000000615008,
+  "p95_ms": 0.288012999988041,
+  "mean_ms": 0.1298612992697274
+ },
+ "frontier": {
+  "n": 137,
+  "intent_acc": 1.0,
+  "exact_match": 1.0,
+  "slot_precision": 1.0,
+  "slot_recall": 1.0,
+  "slot_f1": 1.0,
+  "by_lang": {
+   "en": {
+    "n": 61,
+    "intent_acc": 1.0,
+    "exact": 1.0
+   },
+   "mix": {
+    "n": 21,
+    "intent_acc": 1.0,
+    "exact": 1.0
+   },
+   "pcm": {
+    "n": 55,
+    "intent_acc": 1.0,
+    "exact": 1.0
+   }
+  },
+  "p50_ms": 1311.786944000005,
+  "p95_ms": 1954.0885950000302,
+  "mean_ms": 1382.9021294598515,
+  "errors": 0
+ },
+ "frontier-first": {
+  "n": 137,
+  "intent_acc": 1.0,
+  "exact_match": 1.0,
+  "slot_precision": 1.0,
+  "slot_recall": 1.0,
+  "slot_f1": 1.0,
+  "by_lang": {
+   "en": {
+    "n": 61,
+    "intent_acc": 1.0,
+    "exact": 1.0
+   },
+   "mix": {
+    "n": 21,
+    "intent_acc": 1.0,
+    "exact": 1.0
+   },
+   "pcm": {
+    "n": 55,
+    "intent_acc": 1.0,
+    "exact": 1.0
+   }
+  },
+  "p50_ms": 1311.786944000005,
+  "p95_ms": 1954.0885950000302,
+  "mean_ms": 1382.9021294598515
+ },
+ "hybrid-frontier": {
+  "n": 137,
+  "intent_acc": 1.0,
+  "exact_match": 1.0,
+  "slot_precision": 1.0,
+  "slot_recall": 1.0,
+  "slot_f1": 1.0,
+  "by_lang": {
+   "en": {
+    "n": 61,
+    "intent_acc": 1.0,
+    "exact": 1.0
+   },
+   "mix": {
+    "n": 21,
+    "intent_acc": 1.0,
+    "exact": 1.0
+   },
+   "pcm": {
+    "n": 55,
+    "intent_acc": 1.0,
+    "exact": 1.0
+   }
+  },
+  "p50_ms": 0.08492000000615008,
+  "p95_ms": 0.288012999988041,
+  "mean_ms": 0.1298612992697274,
+  "model_share": 0.0
+ },
+ "_v1_local_models": {
+  "rules": {
+   "intent_acc": 1.0,
+   "exact_match": 1.0,
+   "slot_f1": 1.0,
+   "p50_ms": 0.09003299987853097,
+   "p95_ms": 0.30884200009495544
+  },
+  "slm-0.5b": {
+   "intent_acc": 0.6861313868613139,
+   "exact_match": 0.5547445255474452,
+   "slot_f1": 0.8383458646616542,
+   "p50_ms": 3237.3398670001734,
+   "p95_ms": 4134.566273000019
+  },
+  "hybrid-0.5b": {
+   "intent_acc": 1.0,
+   "exact_match": 1.0,
+   "slot_f1": 1.0,
+   "p50_ms": 0.09003299987853097,
+   "p95_ms": 0.30884200009495544
+  },
+  "slm-1.5b": {
+   "intent_acc": 0.9854014598540146,
+   "exact_match": 0.927007299270073,
+   "slot_f1": 0.9819494584837546,
+   "p50_ms": 5672.287818000314,
+   "p95_ms": 6644.158111000252
+  },
+  "hybrid-1.5b": {
+   "intent_acc": 1.0,
+   "exact_match": 1.0,
+   "slot_f1": 1.0,
+   "p50_ms": 0.09003299987853097,
+   "p95_ms": 0.30884200009495544
+  }
+ },
+ "_meta": {
+  "date": "2026-10-22 15:59",
+  "model": "claude-sonnet-5-5",
+  "n_test": 137,
+  "usage": {
+   "calls": 137,
+   "input_tokens": 201348,
+   "output_tokens": 6136,
+   "seconds": 188.39557675800006
+  },
+  "python": "3.13.16",
+  "note": "latency includes the network round trip from the evaluation machine"
+ }
+}

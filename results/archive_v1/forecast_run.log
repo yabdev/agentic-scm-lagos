@@ -1,0 +1,6 @@
+h1 lightgbm        {'MAE': 36.5, 'RMSE': 95.522, 'WAPE': 0.79, 'MASE': 0.73, 'n': 5000}
+h1 seasonal_naive  {'MAE': 45.862, 'RMSE': 122.541, 'WAPE': 0.992, 'MASE': 0.912, 'n': 5000}
+h1 moving_avg_7    {'MAE': 43.207, 'RMSE': 103.307, 'WAPE': 0.935, 'MASE': 0.859, 'n': 5000}
+h3 lightgbm        {'MAE': 36.469, 'RMSE': 95.888, 'WAPE': 0.793, 'MASE': 0.729, 'n': 4900}
+h3 seasonal_naive  {'MAE': 45.905, 'RMSE': 123.39, 'WAPE': 0.999, 'MASE': 0.912, 'n': 4900}
+h3 moving_avg_7    {'MAE': 42.827, 'RMSE': 102.976, 'WAPE': 0.932, 'MASE': 0.853, 'n': 4900}

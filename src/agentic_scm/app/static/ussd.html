@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>USSD Simulator</title><link rel="stylesheet" href="/static/style.css">
+<style>.phone{max-width:340px;margin:20px auto;border:10px solid #333;border-radius:28px;padding:18px;background:var(--card)}
+.screen{min-height:200px;white-space:pre-wrap;font-family:ui-monospace,monospace;font-size:14px;border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:10px}</style></head><body>
+<header><h1>USSD simulator — dial *384*55#</h1><a href="/dashboard">Dashboard</a></header>
+<div class="phone"><div class="screen" id="screen">Press Dial to start a session.</div>
+<div class="row"><input id="in" placeholder="Reply" style="flex:1" onkeydown="if(event.key==='Enter')send()"><button onclick="send()">Send</button></div>
+<div class="row" style="margin-top:8px"><button class="ghost" onclick="dial()">Dial *384*55#</button><span class="muted" id="len"></span></div></div>
+<script>
+let sid=null,path=[];const phone='+2348030000000';const $=id=>document.getElementById(id);
+async function post(text){const b=new URLSearchParams({sessionId:sid,phoneNumber:phone,serviceCode:'*384*55#',text});const r=await fetch('/api/v1/ussd',{method:'POST',body:b});const t=await r.text();$('screen').textContent=t.replace(/^(CON|END) /,'');$('len').textContent=t.length+' chars';if(t.startsWith('END')){sid=null;path=[]}}
+function dial(){sid='s'+Date.now();path=[];post('')}
+function send(){if(!sid){dial();return}path.push($('in').value.trim());$('in').value='';post(path.join('*'))}
+</script></body></html>

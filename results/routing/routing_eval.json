@@ -1,0 +1,75 @@
+{
+ "n6": {
+  "ortools": {
+   "minutes_per_stop": 40.39065383333334,
+   "km_per_stop": 24.049263500000002,
+   "share_served": 1.0,
+   "solve_p50_ms": 2.3927285000127085,
+   "solve_p95_ms": 3.547320999814474
+  },
+  "greedy": {
+   "minutes_per_stop": 47.64199995833334,
+   "km_per_stop": 30.77926,
+   "share_served": 1.0,
+   "solve_p50_ms": 0.032171000043490494,
+   "solve_p95_ms": 0.04878200002167432
+  },
+  "direct": {
+   "minutes_per_stop": 64.90324448333334,
+   "km_per_stop": 41.4668292,
+   "share_served": 0.8333333333333335,
+   "solve_p50_ms": 0.005200499913371459,
+   "solve_p95_ms": 0.006997000127739739
+  }
+ },
+ "n10": {
+  "ortools": {
+   "minutes_per_stop": 35.71330153819444,
+   "km_per_stop": 19.676413505555555,
+   "share_served": 0.995,
+   "solve_p50_ms": 4.502663499920345,
+   "solve_p95_ms": 6.157719999919209
+  },
+  "greedy": {
+   "minutes_per_stop": 43.9471627775463,
+   "km_per_stop": 26.643474902777776,
+   "share_served": 0.995,
+   "solve_p50_ms": 0.06974800010084437,
+   "solve_p95_ms": 0.09956899998542212
+  },
+  "direct": {
+   "minutes_per_stop": 65.99986531666667,
+   "km_per_stop": 42.346042,
+   "share_served": 0.5,
+   "solve_p50_ms": 0.0075965000405631145,
+   "solve_p95_ms": 0.008760999890000676
+  }
+ },
+ "n14": {
+  "ortools": {
+   "minutes_per_stop": 32.07945608814103,
+   "km_per_stop": 16.61188574084249,
+   "share_served": 0.9928571428571429,
+   "solve_p50_ms": 5.497177000052034,
+   "solve_p95_ms": 7.279427999947075
+  },
+  "greedy": {
+   "minutes_per_stop": 39.28083348046398,
+   "km_per_stop": 22.6738986529304,
+   "share_served": 0.9885714285714287,
+   "solve_p50_ms": 0.07975649998570589,
+   "solve_p95_ms": 0.10427999995954451
+  },
+  "direct": {
+   "minutes_per_stop": 66.03115191666667,
+   "km_per_stop": 42.335082,
+   "share_served": 0.35714285714285715,
+   "solve_p50_ms": 0.006859999984953902,
+   "solve_p95_ms": 0.007515000106650405
+  }
+ },
+ "_meta": {
+  "router_calls": 300,
+  "router_cap_reached": 0
+ }
+}

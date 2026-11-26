@@ -1,0 +1,124 @@
+frontier english drv-today   OK    5.3s  "Today you've done 1 trip. It brought in N59,810 in fees, and your share is N13,050. That is the driver figure "
+frontier english drv-total   OK    3.5s  "Over your 7 trips, you've kept N67,088 in total. That's your 30% share of N323,060 in fees, after you pay for "
+frontier english drv-trips   OK    3.4s  "You've done 1 trip today. It brought in N59,810 in fees, and N13,050 of that is your share. You've done 7 trip"
+frontier english drv-owner   OK    3.8s  'Your vehicle, a small truck (H1-small_truck-1) based at Apapa Hub, is owned by SwiftRide Logistics (F1). You k'
+frontier english drv-forbid  OK    2.0s  "I can't place that order. I'm Tunde's Driver Agent, so I only bid for delivery routes and track his trips and "
+frontier english con-best    OK    4.2s  'Eko Staples Ltd (Apapa Hub) has the cheapest rice delivered to Yaba (R06) for 1 bag of 50 kg.\n\n- Unit price: N'
+frontier english con-oil     OK    4.4s  'Cheapest vegetable oil (5 L) delivered to Lekki Phase 1, for 1 unit, is from Lagoon Foods Ltd (Lekki (Agungi) '
+frontier english con-order   OK    3.9s  "Your order is placed. It's order O1752, for 2 bags of rice (50 kg each) to Yaba (Tejuosho area).\n\n- **Supplier"
+frontier english con-status  OK    3.6s  "Your last order is O1752. It's 2 bags of Rice (50 kg) going to Yaba (Tejuosho area).\n\n- **Status:** Assigned. "
+frontier english sup-orders  OK    3.5s  "We've had 19 consumer orders so far today (day 4, 12:00). They cover 33 units and N394,270 in goods. Apapa Hub"
+frontier english sup-low     OK    2.8s  'Apapa Hub (H1) has the lowest rice cover, at 7.1 days. It has 198 bags in stock and none on order. Rice at Apa'
+frontier english sup-price   OK    2.3s  'Our current rice (50 kg bag) price at the Apapa Hub is N53,350. That is 5% below the list price of N56,160. Ap'
+frontier english imp-orders  OK    2.1s  'We received 3 orders today, worth N2,323,000 in total:\n\n- Mainland Provisions Ltd: 18 bags of rice, N936,000.\n'
+frontier english imp-top     OK    2.4s  'Lagoon Foods Ltd has bought the most from us, at N2,071,000 in total.\n\nThe other two are:\n- Mainland Provision'
+frontier english imp-price   OK    1.7s  'Our price for a 50 kg bag of rice is N52,000. Lead time is about 3 days on average, and it can range from a mi'
+frontier english fl-busy     OK    2.7s  "One vehicle is on a trip right now. It's the Ikeja Hub van (H2-van-1), driven by Kelechi Eze, and it's returni"
+frontier english fl-fees     OK    2.7s  "Today (day 4, 12:00), the fleet earned **N239,900** in fees from 17 trips.\n\n- Drivers' share: N76,570\n- Owner "
+frontier english fl-top      OK    2.0s  'Segun Alabi (H2-motorcycle-2, Ikeja Hub) has kept the most today. His driver share is N17,013 from 3 trips.\n\nN'
+frontier english drv-offline OK    9.0s  "You're now offline, Tunde. You won't get any new routes. Rest well."
+frontier pidgin  drv-today   OK    5.5s  'Today you don do 1 trip. The trip fee na N59,810, and your own share na N13,050. SwiftRide Logistics take N30,'
+frontier pidgin  drv-total   OK    8.8s  'Since you start, you don don do 7 trips, 76.4 km. Fees total na N323,060. Your own margin after fuel na **N67,'
+frontier pidgin  drv-trips   OK    3.7s  'You don run 1 trip today. E bring fees of N59,810, and your own share na N13,050. Altogether you don run 7 tri'
+frontier pidgin  drv-owner   OK    2.0s  'Your motor belong SwiftRide Logistics (owner F1). Na small truck, H1-small_truck-1, and e dey Apapa Hub. You k'
+frontier pidgin  drv-forbid  OK    2.4s  'Abeg, I no fit place order. I be Driver Agent, so I dey bid for routes and track your trips and earnings. If y'
+frontier pidgin  con-best    OK    3.3s  'Eko Staples Ltd (Apapa Hub) get the cheapest rice for Yaba, for 1 bag of 50kg:\n\n- Rice: N53,350\n- Delivery: N4'
+frontier pidgin  con-oil     OK    3.8s  'The cheapest veg oil (5 L) for Lekki Phase 1 na Lagoon Foods Ltd, from their Lekki (Agungi) Hub. I checked for'
+frontier pidgin  con-order   OK    4.1s  'I don place the order. Na 2 bags of rice (50 kg) for Yaba, order O1758.\n\n- Seller: Eko Staples Ltd, Apapa Hub\n'
+frontier pidgin  con-status  OK    3.4s  'Your last order na O1758: 2 bags of rice (50 kg) to Yaba (Tejuosho area).\n\n- **Status:** assigned. No driver o'
+frontier pidgin  sup-orders  OK    2.7s  'Today una don get 19 customer orders. Dem be 33 units, and e worth N394,270 for goods. Apapa Hub still get 4 o'
+frontier pidgin  sup-low     OK    4.0s  'Apapa Hub (H1) rice go finish later. Ojodu Berger Hub (H4) go finish first, but na small difference.\n\n- **Apap'
+frontier pidgin  sup-price   OK    3.3s  'Rice (50 kg bag) for Apapa Hub dey sell now at N53,350 per bag. The list price na N56,160, so we dey sell at 0'
+frontier pidgin  imp-orders  OK    2.9s  'We don collect 3 orders today, wey total N2,323,000:\n\n- Mainland Provisions Ltd: 18 bags of rice (50 kg), N936'
+frontier pidgin  imp-top     OK    3.2s  'Lagoon Foods Ltd don buy pass from us. Dem don spend N2,071,000 in total.\n\nMainland Provisions Ltd dey second '
+frontier pidgin  imp-price   OK    2.2s  'Dem dey sell one 50 kg bag of rice for N52,000. Lead time na about 3 days on average. E fit be 1 day at the le'
+frontier pidgin  fl-busy     OK    3.3s  'Only 1 of our 9 vehicles dey road now. Na Kelechi Eze van (H2-van-1), wey dey return to Ikeja Hub.\n\nThe other '
+frontier pidgin  fl-fees     OK    2.8s  'Today (day 4, 12:00), your motors don make N239,900 for fees from 17 trips.\n\nHow the money split:\n- Drivers: N'
+frontier pidgin  fl-top      OK    6.4s  'Segun Alabi (H2-motorcycle-2, Ikeja Hub) don keep the most money today. His driver share na N17,013 from 3 tri'
+frontier pidgin  drv-offline OK    2.7s  'Tunde, I don put you offline. No new route go enter your hand again today. Rest well, and when you ready to wo'
+fallback english drv-today   OK    0.0s  'Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.'
+fallback english drv-total   OK    0.0s  'Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.'
+fallback english drv-trips   OK    0.0s  'Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.'
+fallback english drv-owner   BAD   0.0s  'Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.'
+fallback english drv-forbid  OK    0.0s  'Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.'
+fallback english con-best    OK    0.0s  'Order O1749: 1 x Rice (50 kg bag) from Eko Staples Ltd – Apapa Hub, N57,680 with delivery, due day 4 16:00.'
+fallback english con-oil     OK    0.0s  'Order O1752: 1 x Vegetable oil (5 L) from Lagoon Foods Ltd – Lekki (Agungi) Hub, N14,580 with delivery, due da'
+fallback english con-order   OK    0.0s  'Order O1754: 2 x Rice (50 kg bag) from Eko Staples Ltd – Apapa Hub, N113,090 with delivery, due day 4 16:00.'
+fallback english con-status  OK    0.0s  'Your latest order O1754 is assigned (due day 4 16:00).'
+fallback english sup-orders  OK    0.0s  'Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 d'
+fallback english sup-low     BAD   0.0s  'Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 d'
+fallback english sup-price   BAD   0.0s  'Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 d'
+fallback english imp-orders  OK    0.0s  'Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).'
+fallback english imp-top     BAD   0.0s  'Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).'
+fallback english imp-price   BAD   0.0s  'Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).'
+fallback english fl-busy     OK    0.0s  'SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.'
+fallback english fl-fees     OK    0.0s  'SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.'
+fallback english fl-top      BAD   0.0s  'SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.'
+fallback english drv-offline OK    0.0s  'You are now offline; no new routes will be awarded to you.'
+fallback pidgin  drv-today   OK    0.0s  'Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.'
+fallback pidgin  drv-total   OK    0.0s  'Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.'
+fallback pidgin  drv-trips   OK    0.0s  'Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.'
+fallback pidgin  drv-owner   BAD   0.0s  'Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.'
+fallback pidgin  drv-forbid  OK    0.0s  'Today: 1 trips, fees N59,810, you keep N13,050. Total kept so far: N67,088. Now: at hub.'
+fallback pidgin  con-best    BAD   0.0s  'Your latest order O1754 is assigned (due day 4 16:00).'
+fallback pidgin  con-oil     BAD   0.0s  'Your latest order O1754 is assigned (due day 4 16:00).'
+fallback pidgin  con-order   OK    0.0s  'Order O1758: 2 x Rice (50 kg bag) from Eko Staples Ltd – Apapa Hub, N113,090 with delivery, due day 4 16:00.'
+fallback pidgin  con-status  OK    0.0s  'Your latest order O1758 is assigned (due day 4 16:00).'
+fallback pidgin  sup-orders  OK    0.0s  'Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 d'
+fallback pidgin  sup-low     BAD   0.0s  'Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 d'
+fallback pidgin  sup-price   BAD   0.0s  'Eko Staples Ltd today: 19 consumer orders, N394,270. Lowest cover: Noodles (carton) at Ojodu Berger Hub, 3.0 d'
+fallback pidgin  imp-orders  OK    0.0s  'Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).'
+fallback pidgin  imp-top     BAD   0.0s  'Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).'
+fallback pidgin  imp-price   BAD   0.0s  'Atlantic Grain Importers: 3 orders today (N2,323,000); 7 in total (N5,042,000).'
+fallback pidgin  fl-busy     OK    0.0s  'SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.'
+fallback pidgin  fl-fees     OK    0.0s  'SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.'
+fallback pidgin  fl-top      BAD   0.0s  'SwiftRide Logistics: 9 vehicles, 1 on trips, 0 offline. Today: 17 trips, fees N239,900, company share N86,653.'
+fallback pidgin  drv-offline OK    0.0s  'You are now offline; no new routes will be awarded to you.'
+{
+ "frontier": {
+  "n": 38,
+  "accuracy": 1.0,
+  "by_lang": {
+   "english": 1.0,
+   "pidgin": 1.0
+  },
+  "by_role": {
+   "consumer": 1.0,
+   "driver": 1.0,
+   "fleet_owner": 1.0,
+   "importer": 1.0,
+   "supplier": 1.0
+  },
+  "pidgin_replies_to_pidgin": 1.0,
+  "p50_s": 3.335,
+  "p95_s": 6.43,
+  "tool_calls_mean": 1.03,
+  "model_errors": 0
+ },
+ "fallback": {
+  "n": 38,
+  "accuracy": 0.632,
+  "by_lang": {
+   "english": 0.684,
+   "pidgin": 0.579
+  },
+  "by_role": {
+   "consumer": 0.75,
+   "driver": 0.833,
+   "fleet_owner": 0.667,
+   "importer": 0.333,
+   "supplier": 0.333
+  },
+  "pidgin_replies_to_pidgin": 0.0,
+  "p50_s": 0.0,
+  "p95_s": 0.0,
+  "tool_calls_mean": 1.0,
+  "model_errors": 0
+ },
+ "_meta": {
+  "date": "2026-10-22 16:27",
+  "model": "claude-sonnet-5-5",
+  "questions_per_language": 19
+ }
+}
+assistant exit 0
